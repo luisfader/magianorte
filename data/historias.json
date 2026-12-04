@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "la-estrella-y-el-abismo",
+    "coleccion": "adolescencia",
+    "idiomas": ["es"],
+    "titulo": {
+      "es": "La estrella y el abismo"
+    }
+  }
+]
