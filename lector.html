@@ -97,7 +97,7 @@ body { background: radial-gradient(90% 40% at 50% 0%, #0f1e44, var(--noche) 70%)
 <script>
 {
   const params = new URLSearchParams(location.search);
-  const id = params.get("id") || "";
+  let id = params.get("id") || "";
   let lang = MN_idioma();
   let meta = null;
   let tam = 19;
@@ -283,7 +283,12 @@ body { background: radial-gradient(90% 40% at 50% 0%, #0f1e44, var(--noche) 70%)
   MN_aplicar(lang);
   fetch("data/historias.json", { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : []))
-    .then((d) => { meta = (Array.isArray(d) ? d : []).find((h) => h.id === id) || null; cargar(); })
+    .then((d) => {
+      meta = (Array.isArray(d) ? d : []).find((h) => h.id === id || (h.antes || []).includes(id)) || null;
+      // Enlace viejo (el libro cambió de id): pasar al id actual sin perder el capítulo.
+      if (meta && meta.id !== id) { id = meta.id; history.replaceState(null, "", url(cap)); }
+      cargar();
+    })
     .catch(() => mostrarAviso("lec_noexiste"));
 }
 </script>

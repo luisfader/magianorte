@@ -1,15 +1,27 @@
 [
   {
-    "id": "la-estrella-y-el-abismo",
+    "id": "conflicto",
     "tipo": "novela",
-    "generos": ["fantasia", "aventura", "novela"],
-    "idiomas": ["es"],
+    "generos": [
+      "fantasia",
+      "aventura",
+      "novela"
+    ],
+    "idiomas": [
+      "es"
+    ],
     "titulo": {
-      "es": "La estrella y el abismo"
+      "es": "Conflicto"
     },
     "anotacion": {
       "es": "Durante veinte años, el científico Juan VIII anotó en cuadernos negros lo que nadie quería ver: pozos que hervían sin fuego, golondrinas que volaban al revés, algo que golpeaba desde muy abajo, como quien llama a una puerta. Una noche el cielo se parte sobre la meseta del norte, y su hija Shelina, entrenada toda la vida para ese momento, encuentra en el cráter un huevo y, adentro, a un hombre idéntico a cualquier otro: Lando. Mientras las puertas del abismo se abren en todo el mundo y las ciudades caen, Lando, Shelina, el motociclista Humbert y Yana, una guerrera que lleva quinientos años esperando, viajan hacia Máscara, la ciudad del norte donde duerme Humanidad, un robot gigante construido en secreto. Allí los espera el Ángel Supremo, el ángel del abismo del que habla el Apocalipsis. Una novela de fantasía y aventura sobre la pérdida, el amor y la pregunta de para qué vivimos."
     },
-    "portada": { "c1": "#2b2f6b", "c2": "#0b0f26" }
+    "portada": {
+      "c1": "#2b2f6b",
+      "c2": "#0b0f26"
+    },
+    "antes": [
+      "la-estrella-y-el-abismo"
+    ]
   }
 ]
