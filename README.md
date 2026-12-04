@@ -20,42 +20,40 @@ historias/ID/xx.md    Texto de cada historia, un archivo por idioma
 favicon.svg           Estrella fugaz
 ```
 
-## Colecciones
+## Catálogo
 
-| clave          | es                    | ru                   | it                  | en                  | sr                   |
-|----------------|-----------------------|----------------------|---------------------|---------------------|----------------------|
-| `infancia`     | Cuadernos de infancia | Детские тетради      | Quaderni d'infanzia | Childhood Notebooks | Sveske iz detinjstva |
-| `adolescencia` | Años de tinta         | Годы чернил          | Anni d'inchiostro   | Years of Ink        | Godine mastila       |
-| `paralelas`    | Orillas paralelas     | Параллельные берега  | Sponde parallele    | Parallel Shores     | Paralelne obale      |
+La portada muestra el catálogo de libros (como en litmir): tapa, título, autor, género, año, idiomas,
+cantidad de capítulos, tiempo de lectura, anotación y botones «Leer» e «Índice». Tiene buscador por título.
+Los libros se ordenan por año (los más nuevos primero) y después por título.
 
-## Cómo añadir una historia
+Géneros disponibles (clave → texto en `js/i18n.js`): `fantasia`, `aventura`, `cienciaficcion`, `novela`.
+Para un género nuevo, añadir `g_clave` en los cinco idiomas.
+
+## Cómo añadir un libro
 
 1. Crear la carpeta `historias/el-faro/` con un archivo por idioma: `es.md`, `ru.md`, `it.md`, `en.md`, `sr.md`.
    Texto plano: párrafos separados por una línea en blanco, `## Título` para un subtítulo, `***` para un separador.
    Si el texto tiene varios `## Título`, el lector lo muestra como libro: una página de índice y un capítulo por página,
    con «Anterior / Índice / Siguiente» (también con las flechas del teclado) y marcador de «Seguir leyendo».
    Un `## Título` sin texto debajo es una parte (por ejemplo `## Primera parte: La estrella`) y agrupa los capítulos que siguen en el índice.
-2. Añadir la ficha en `data/historias.json`:
+2. Añadir la ficha en `data/historias.json` (solo `id`, `titulo` e `idiomas` son obligatorios):
 
 ```json
 [
   {
     "id": "el-faro",
-    "coleccion": "infancia",
+    "tipo": "novela",
+    "generos": ["fantasia", "aventura"],
     "anio": 1994,
     "idiomas": ["es", "ru", "it", "en", "sr"],
-    "titulo": {
-      "es": "El faro",
-      "ru": "Маяк",
-      "it": "Il faro",
-      "en": "The Lighthouse",
-      "sr": "Svetionik"
-    }
+    "titulo": { "es": "El faro", "ru": "Маяк", "it": "Il faro", "en": "The Lighthouse", "sr": "Svetionik" },
+    "anotacion": { "es": "Breve resumen del libro…", "ru": "…" },
+    "portada": { "c1": "#2b2f6b", "c2": "#0b0f26" }
   }
 ]
 ```
 
-La historia aparece sola en su colección; en cada colección vacía se muestra «Próximamente».
+`portada` son los dos colores del degradado de la tapa. La cantidad de capítulos y los minutos de lectura se calculan solos.
 
 ## Ver en local
 

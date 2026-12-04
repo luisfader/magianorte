@@ -31,7 +31,7 @@
     <span><b data-t="marca">Magia del Norte</b><small data-t="marcaSub">Editorial</small></span>
   </a>
   <nav class="menu">
-    <a href="#colecciones" data-t="nav_colecciones">Colecciones</a>
+    <a href="#catalogo" data-t="nav_catalogo">Catálogo</a>
     <a href="#autor" data-t="nav_autor">El autor</a>
     <a href="#editorial" data-t="nav_editorial">La editorial</a>
   </nav>
@@ -65,80 +65,66 @@
     <h1 data-t="marca">Magia del Norte</h1>
     <p class="lead" data-t="hero_lead">Historias que esperaron años en cuadernos viejos, relatos escritos de niño y de adolescente, y caminos paralelos que todavía no vieron la luz. Ahora llegan, despacio, como la aurora.</p>
     <div class="acciones">
-      <a class="btn btn-luz" href="#colecciones" data-t="hero_cta">Explorar colecciones</a>
+      <a class="btn btn-luz" href="#catalogo" data-t="hero_cta">Explorar el catálogo</a>
       <a class="btn btn-borde" href="#autor" data-t="hero_cta2">Conocer al autor</a>
     </div>
   </div>
-  <a class="bajar" href="#colecciones" aria-label="↓">↓</a>
+  <a class="bajar" href="#catalogo" aria-label="↓">↓</a>
 </section>
 
-<!-- ================= COLECCIONES ================= -->
+<!-- ================= CATÁLOGO ================= -->
 <style>
-.colecciones { background: var(--noche); border-top: 1px solid var(--linea); }
-.colecciones .cabeza { margin-bottom: 44px; }
-.libros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.libro {
-  position: relative; border-radius: 4px 18px 18px 4px; padding: 30px 26px 26px 38px;
-  background: linear-gradient(160deg, var(--c1), var(--c2)); border: 1px solid rgba(255,255,255,.1);
-  box-shadow: 0 30px 60px -20px rgba(0,0,0,.7), inset 10px 0 0 rgba(0,0,0,.25), inset 12px 0 0 rgba(255,255,255,.06);
-  display: flex; flex-direction: column; min-height: 420px; transition: transform .35s;
+.catalogo { background: var(--noche); border-top: 1px solid var(--linea); }
+.catalogo .cabeza { margin-bottom: 34px; }
+.barra { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between;
+  padding: 0 0 18px; margin: 0 0 8px; border-bottom: 1px solid var(--linea); }
+.buscar { flex: 1 1 280px; max-width: 420px; min-height: 46px; padding: 0 18px; border-radius: 999px; font: 400 16px/1 var(--sans);
+  color: var(--nieve); background: var(--vidrio); border: 1px solid var(--linea); }
+.buscar::placeholder { color: var(--niebla); }
+.buscar:focus { outline: none; border-color: var(--aurora); }
+.cuenta { color: var(--niebla); font-size: 14px; }
+.lista-libros { list-style: none; margin: 0; padding: 0; }
+.ficha { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 26px; padding: 30px 0; border-bottom: 1px solid var(--linea); }
+.tapa { position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 2 / 3; width: 150px;
+  padding: 16px 12px 12px 18px; border-radius: 3px 8px 8px 3px; text-decoration: none; color: var(--nieve); overflow: hidden;
+  background: linear-gradient(165deg, var(--c1, #22305e), var(--c2, #0a1024));
+  box-shadow: 0 18px 34px -14px rgba(0,0,0,.8), inset 6px 0 0 rgba(0,0,0,.28), inset 7px 0 0 rgba(255,255,255,.07); transition: transform .3s; }
+.tapa:hover { transform: translateY(-4px); }
+.tapa::after { content: ""; position: absolute; inset: 8px 8px 8px 14px; border: 1px solid rgba(234,241,248,.18); border-radius: 2px 5px 5px 2px; pointer-events: none; }
+.tapa .t-autor { font: 600 10px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+.tapa svg { width: 46px; height: 46px; align-self: center; color: var(--nieve); }
+.tapa .t-titulo { font: 600 21px/1.05 var(--serif); text-wrap: balance; }
+.datos h3 { font: 600 clamp(26px, 3vw, 34px)/1.1 var(--serif); margin: 0 0 4px; }
+.datos h3 a { text-decoration: none; }
+.datos h3 a:hover { color: var(--aurora); }
+.datos .por { color: var(--ventana); font: italic 500 19px/1.3 var(--serif); margin: 0 0 14px; }
+.datos dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 16px; font-size: 14px; }
+.datos dt { color: var(--niebla); }
+.datos dd { margin: 0; }
+.etiqueta { display: inline-block; padding: 2px 10px; margin: 0 4px 4px 0; border-radius: 999px; border: 1px solid var(--linea); font-size: 13px; }
+.anotacion { color: #c9d5e6; margin: 0; max-width: 70ch; }
+.anotacion.corta { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.mas { background: none; border: 0; padding: 6px 0; min-height: 44px; color: var(--aurora); font: 600 14px/1 var(--sans); cursor: pointer; }
+.acciones-libro { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.vacio-cat { color: var(--niebla); text-align: center; padding: 50px 0; }
+@media (max-width: 620px) {
+  .ficha { grid-template-columns: 104px minmax(0, 1fr); gap: 16px; }
+  .tapa { width: 104px; padding: 10px 8px 8px 13px; } .tapa svg { width: 30px; height: 30px; } .tapa .t-titulo { font-size: 15px; } .tapa .t-autor { font-size: 8px; }
+  .datos .anotacion, .datos .mas, .acciones-libro { grid-column: 1 / -1; }
 }
-.libro:hover { transform: translateY(-6px) rotate(-.4deg); }
-.libro::after { content: ""; position: absolute; inset: 14px 14px 14px 26px; border: 1px solid rgba(234,241,248,.18); border-radius: 2px 10px 10px 2px; pointer-events: none; }
-.libro .emb { width: 64px; height: 64px; color: var(--nieve); margin-bottom: 22px; }
-.libro h3 { font: 600 30px/1.1 var(--serif); margin: 0 0 10px; text-wrap: balance; }
-.libro p { color: #c9d5e6; margin: 0 0 22px; }
-.libro .lista { list-style: none; margin: auto 0 0; padding: 0; position: relative; z-index: 1; }
-.libro .lista li + li { border-top: 1px solid var(--linea); }
-.libro .lista a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; text-decoration: none; }
-.libro .lista a:hover span:first-child { color: var(--aurora); }
-.libro .lista .anio { color: var(--niebla); font-size: 13px; white-space: nowrap; }
-.pronto { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--niebla); margin-top: auto; }
-.pronto::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--aurora); box-shadow: 0 0 12px var(--aurora); animation: titila 2.4s infinite; }
-@keyframes titila { 50% { opacity: .25; } }
-.l-infancia { --c1: #1d3a6b; --c2: #0f1f40; }
-.l-adolescencia { --c1: #3a2350; --c2: #150f2e; }
-.l-paralelas { --c1: #114a4a; --c2: #0a1e2c; }
-@media (max-width: 900px) { .libros { grid-template-columns: minmax(0, 1fr); } .libro { min-height: 0; } }
 </style>
-<section class="banda colecciones" id="colecciones">
+<section class="banda catalogo" id="catalogo">
   <div class="dentro">
     <div class="cabeza">
       <span class="runa" aria-hidden="true">ᚾ</span>
-      <h2 class="tit" data-t="col_titulo">Colecciones</h2>
-      <p class="sub" data-t="col_lead">Tres orillas de un mismo mundo.</p>
+      <h2 class="tit" data-t="cat_titulo">Catálogo</h2>
+      <p class="sub" data-t="cat_lead">Todas las novelas y relatos de la editorial.</p>
     </div>
-    <div class="libros">
-      <article class="libro l-infancia" data-col="infancia">
-        <svg class="emb" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M40 10a18 18 0 1 0 14 30A22 22 0 0 1 40 10Z" fill="#ffc96b" fill-opacity=".18"/>
-          <path d="M8 50h48M14 50l6-10h24l6 10M32 40V22l10 14H32"/>
-          <circle cx="16" cy="16" r="1.4" fill="currentColor"/><circle cx="26" cy="9" r="1" fill="currentColor"/>
-        </svg>
-        <h3 data-t="c_infancia">Cuadernos de infancia</h3>
-        <p data-t="c_infancia_d">Los primeros relatos, escritos con letra de niño y ojos enormes.</p>
-        <ul class="lista"></ul>
-      </article>
-      <article class="libro l-adolescencia" data-col="adolescencia">
-        <svg class="emb" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M50 8C34 14 24 30 20 48l4 2C30 34 40 22 54 12Z" fill="#f2a7c3" fill-opacity=".18"/>
-          <path d="M20 48l-4 8M24 50c-6 2-10 2-14 0"/>
-          <path d="M44 40v14M40 54h8M44 40c-3-3-3-6 0-10 3 4 3 7 0 10Z" fill="#ffc96b" fill-opacity=".3"/>
-        </svg>
-        <h3 data-t="c_adolescencia">Años de tinta</h3>
-        <p data-t="c_adolescencia_d">Historias de la adolescencia: fuego, preguntas y noches largas.</p>
-        <ul class="lista"></ul>
-      </article>
-      <article class="libro l-paralelas" data-col="paralelas">
-        <svg class="emb" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
-          <path d="M6 44c10-6 20-6 30 0s18 6 22 2M6 54c10-6 20-6 30 0s18 6 22 2"/>
-          <path d="M32 6l2.5 9.5L44 18l-9.5 2.5L32 30l-2.5-9.5L20 18l9.5-2.5Z" fill="#6ff2c1" fill-opacity=".35"/>
-        </svg>
-        <h3 data-t="c_paralelas">Orillas paralelas</h3>
-        <p data-t="c_paralelas_d">Relatos que caminan junto a los otros mundos del autor, pero por su propio sendero.</p>
-        <ul class="lista"></ul>
-      </article>
+    <div class="barra">
+      <input class="buscar" id="buscar" type="search" autocomplete="off" placeholder="Buscar por título…" aria-label="Buscar">
+      <span class="cuenta" id="cuenta"></span>
     </div>
+    <ul class="lista-libros" id="libros"></ul>
   </div>
 </section>
 

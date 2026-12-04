@@ -89,7 +89,7 @@ body { background: radial-gradient(90% 40% at 50% 0%, #0f1e44, var(--noche) 70%)
 </header>
 
 <main class="lector">
-  <a class="volver" href="index.html#colecciones">← <span data-t="lec_volver">Volver a las colecciones</span></a>
+  <a class="volver" href="index.html#catalogo">← <span data-t="lec_volver">Volver al catálogo</span></a>
   <div id="contenido"><p class="aviso" data-t="lec_cargando">Cargando…</p></div>
 </main>
 
@@ -187,7 +187,7 @@ body { background: radial-gradient(90% 40% at 50% 0%, #0f1e44, var(--noche) 70%)
     const extra = capitulos.length > 1 ? `<span>${capitulos.length} ${esc(t.lec_caps)}</span>` : "";
     return `
       <header class="encabezado${chico ? " chico" : ""}">
-        <p class="col">${esc(t["c_" + meta.coleccion] || "")}</p>
+        <p class="col">${esc((meta.generos || []).map((g) => t["g_" + g] || g).join(" · "))}</p>
         ${chico ? `<a class="titulo-libro" href="${url(0)}" data-cap="0">${esc(titulo)}</a>` : `<h1>${esc(titulo)}</h1>`}
         ${chico ? "" : `<div class="meta"><span>${esc(t.autor_nombre)}</span>${meta.anio ? "<span>" + esc(meta.anio) + "</span>" : ""}${extra}<span>${min} ${esc(t.lec_min)}</span></div>
         <svg class="adorno" viewBox="0 0 120 12" aria-hidden="true"><path d="M0 6h48M72 6h48" stroke="currentColor"/><path d="M60 0l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#6ff2c1"/></svg>`}
