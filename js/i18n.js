@@ -24,7 +24,8 @@ window.MN_TEXTOS = {
     pie_derechos: "Todos los textos © Luis Fader.", pie_hecho: "Hecho con luz del norte.",
     lec_volver: "Volver a las colecciones", lec_cargando: "Cargando…", lec_noexiste: "Esta historia todavía no existe.",
     lec_noidioma: "Esta historia aún no está disponible en este idioma.", lec_min: "min de lectura",
-    lec_letra: "Tamaño de letra", lec_fin: "Fin"
+    lec_letra: "Tamaño de letra", lec_fin: "Fin",
+    lec_indice: "Índice", lec_empezar: "Empezar a leer", lec_seguir: "Seguir leyendo", lec_ant: "Anterior", lec_sig: "Siguiente", lec_de: "de", lec_caps: "capítulos"
   },
   ru: {
     marca: "Магия Севера",
@@ -47,7 +48,8 @@ window.MN_TEXTOS = {
     pie_derechos: "Все тексты © Роберт Фадер.", pie_hecho: "Сделано при северном свете.",
     lec_volver: "Назад к коллекциям", lec_cargando: "Загрузка…", lec_noexiste: "Этой истории пока нет.",
     lec_noidioma: "Эта история пока недоступна на этом языке.", lec_min: "мин чтения",
-    lec_letra: "Размер шрифта", lec_fin: "Конец"
+    lec_letra: "Размер шрифта", lec_fin: "Конец",
+    lec_indice: "Оглавление", lec_empezar: "Начать чтение", lec_seguir: "Продолжить чтение", lec_ant: "Назад", lec_sig: "Далее", lec_de: "из", lec_caps: "глав"
   },
   it: {
     marca: "Magia del Nord",
@@ -70,7 +72,8 @@ window.MN_TEXTOS = {
     pie_derechos: "Tutti i testi © Roberto Fader.", pie_hecho: "Fatto con la luce del nord.",
     lec_volver: "Torna alle collane", lec_cargando: "Caricamento…", lec_noexiste: "Questa storia non esiste ancora.",
     lec_noidioma: "Questa storia non è ancora disponibile in questa lingua.", lec_min: "min di lettura",
-    lec_letra: "Dimensione del testo", lec_fin: "Fine"
+    lec_letra: "Dimensione del testo", lec_fin: "Fine",
+    lec_indice: "Indice", lec_empezar: "Inizia a leggere", lec_seguir: "Continua a leggere", lec_ant: "Precedente", lec_sig: "Successivo", lec_de: "di", lec_caps: "capitoli"
   },
   en: {
     marca: "Magic of the North",
@@ -93,7 +96,8 @@ window.MN_TEXTOS = {
     pie_derechos: "All texts © Robert Fader.", pie_hecho: "Made with northern light.",
     lec_volver: "Back to the collections", lec_cargando: "Loading…", lec_noexiste: "This story does not exist yet.",
     lec_noidioma: "This story is not yet available in this language.", lec_min: "min read",
-    lec_letra: "Text size", lec_fin: "The end"
+    lec_letra: "Text size", lec_fin: "The end",
+    lec_indice: "Contents", lec_empezar: "Start reading", lec_seguir: "Continue reading", lec_ant: "Previous", lec_sig: "Next", lec_de: "of", lec_caps: "chapters"
   },
   sr: {
     marca: "Magija Severa",
@@ -116,7 +120,8 @@ window.MN_TEXTOS = {
     pie_derechos: "Svi tekstovi © Robert Fader.", pie_hecho: "Napravljeno uz severnu svetlost.",
     lec_volver: "Nazad na kolekcije", lec_cargando: "Učitavanje…", lec_noexiste: "Ova priča još ne postoji.",
     lec_noidioma: "Ova priča još nije dostupna na ovom jeziku.", lec_min: "min čitanja",
-    lec_letra: "Veličina slova", lec_fin: "Kraj"
+    lec_letra: "Veličina slova", lec_fin: "Kraj",
+    lec_indice: "Sadržaj", lec_empezar: "Počni čitanje", lec_seguir: "Nastavi čitanje", lec_ant: "Prethodno", lec_sig: "Sledeće", lec_de: "od", lec_caps: "poglavlja"
   }
 };
 

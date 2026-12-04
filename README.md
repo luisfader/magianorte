@@ -32,6 +32,9 @@ favicon.svg           Estrella fugaz
 
 1. Crear la carpeta `historias/el-faro/` con un archivo por idioma: `es.md`, `ru.md`, `it.md`, `en.md`, `sr.md`.
    Texto plano: párrafos separados por una línea en blanco, `## Título` para un subtítulo, `***` para un separador.
+   Si el texto tiene varios `## Título`, el lector lo muestra como libro: una página de índice y un capítulo por página,
+   con «Anterior / Índice / Siguiente» (también con las flechas del teclado) y marcador de «Seguir leyendo».
+   Un `## Título` sin texto debajo es una parte (por ejemplo `## Primera parte: La estrella`) y agrupa los capítulos que siguen en el índice.
 2. Añadir la ficha en `data/historias.json`:
 
 ```json
