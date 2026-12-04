@@ -46,108 +46,19 @@
 
 <!-- ================= PORTADA ================= -->
 <style>
-.portada { position: relative; min-height: 100svh; display: grid; align-items: start; overflow: hidden;
-  background: radial-gradient(120% 80% at 50% 0%, #0f1e44 0%, var(--noche2) 45%, var(--noche) 100%); }
-.escena { position: absolute; inset: 0; width: 100%; height: 100%; }
-.aur { mix-blend-mode: screen; filter: blur(26px); transform-origin: 50% 30%; }
-.aur1 { animation: ondula 18s ease-in-out infinite alternate; }
-.aur2 { animation: ondula 24s ease-in-out infinite alternate-reverse; }
-.aur3 { animation: ondula 30s ease-in-out infinite alternate; }
-@keyframes ondula { from { transform: translateX(-3%) skewX(-4deg) scaleY(.95); opacity: .75; } to { transform: translateX(3%) skewX(4deg) scaleY(1.08); opacity: 1; } }
-.titila { animation: titila 4s ease-in-out infinite; }
-@keyframes titila { 50% { opacity: .25; } }
-.fugaz { opacity: 0; animation: fugaz 9s ease-in 2s infinite; }
-@keyframes fugaz { 0% { transform: translate(380px, 70px); opacity: 0; } 2% { opacity: 1; } 9% { transform: translate(760px, 205px); opacity: 0; } 100% { transform: translate(760px, 205px); opacity: 0; } }
-.luz { animation: luz 5s ease-in-out infinite; }
-@keyframes luz { 50% { opacity: .75; } }
-.portada .texto { position: relative; z-index: 2; text-align: center; padding: calc(110px + 4vh) max(5vw, 16px) 0; max-width: 860px; margin: 0 auto; }
+.portada { position: relative; min-height: 88svh; display: grid; align-items: center; overflow: hidden; background: var(--noche); }
+.portada .texto { position: relative; z-index: 2; text-align: center; padding: 120px max(5vw, 16px) 90px; max-width: 860px; margin: 0 auto; }
 .kicker { font: italic 500 20px/1.3 var(--serif); color: var(--aurora); margin: 0 0 10px; }
 .portada h1 { font: 600 clamp(52px, 10vw, 112px)/.95 var(--serif); margin: 0; letter-spacing: -.01em;
-  text-shadow: 0 0 60px rgba(111, 242, 193, .25); text-wrap: balance; }
+  text-wrap: balance; }
 .portada .lead { font-size: clamp(16px, 1.6vw, 18px); color: #c9d5e6; max-width: 58ch; margin: 22px auto 30px; }
 .portada .acciones { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .bajar { position: absolute; z-index: 2; left: 50%; bottom: 22px; translate: -50% 0; width: 44px; height: 44px; display: grid; place-items: center;
   border-radius: 50%; border: 1px solid var(--linea); color: var(--niebla); text-decoration: none; animation: bajar 2.4s ease-in-out infinite; }
 @keyframes bajar { 50% { transform: translateY(6px); } }
-@media (max-width: 600px) { .portada .texto { padding-top: 124px; } .kicker { font-size: 18px; } }
+@media (max-width: 600px) { .portada .texto { padding-top: 130px; } .kicker { font-size: 18px; } }
 </style>
 <section class="portada" id="inicio">
-  <svg class="escena" id="escena" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="gA" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#6ff2c1" stop-opacity="0"/>
-        <stop offset=".45" stop-color="#6ff2c1" stop-opacity=".85"/>
-        <stop offset="1" stop-color="#2fb5a0" stop-opacity="0"/>
-      </linearGradient>
-      <linearGradient id="gB" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#8fd8ff" stop-opacity="0"/>
-        <stop offset=".5" stop-color="#8fd8ff" stop-opacity=".6"/>
-        <stop offset="1" stop-color="#3a7bd5" stop-opacity="0"/>
-      </linearGradient>
-      <linearGradient id="gC" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#f2a7c3" stop-opacity="0"/>
-        <stop offset=".5" stop-color="#f2a7c3" stop-opacity=".35"/>
-        <stop offset="1" stop-color="#6ff2c1" stop-opacity="0"/>
-      </linearGradient>
-      <linearGradient id="monte" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#1b2b52"/><stop offset="1" stop-color="#0a1328"/>
-      </linearGradient>
-      <linearGradient id="nieve" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#dfe9f5"/><stop offset="1" stop-color="#8fa5c4"/>
-      </linearGradient>
-      <linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#c9d7ea"/><stop offset=".5" stop-color="#7d93b6"/><stop offset="1" stop-color="#2a3b60"/>
-      </linearGradient>
-      <radialGradient id="halo"><stop offset="0" stop-color="#ffc96b" stop-opacity=".55"/><stop offset="1" stop-color="#ffc96b" stop-opacity="0"/></radialGradient>
-      <g id="pino"><path d="M0-120 22-70H10L34-30H16L44 10H-44L-16-30H-34L-10-70H-22Z"/><rect x="-5" y="10" width="10" height="16"/></g>
-    </defs>
-
-    <g id="estrellas"></g>
-    <linearGradient id="fugazG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eaf1f8" stop-opacity="0"/><stop offset="1" stop-color="#eaf1f8"/></linearGradient>
-    <g class="fugaz"><path d="M-170 -60 0 0" stroke="url(#fugazG)" stroke-width="2" stroke-linecap="round"/><circle r="2.6" fill="#fff"/></g>
-
-    <!-- Aurora -->
-    <path class="aur aur1" fill="url(#gA)" d="M-100 330C200 180 420 420 760 250S1260 160 1700 300L1700 520C1300 380 1100 500 760 470S220 420-100 560Z"/>
-    <path class="aur aur2" fill="url(#gB)" d="M-100 200C300 80 520 300 900 160S1400 120 1700 180L1700 360C1350 300 1150 380 880 330S300 260-100 380Z"/>
-    <path class="aur aur3" fill="url(#gC)" d="M200 420C500 300 700 460 1000 360S1450 330 1700 420L1700 560C1400 480 1200 560 980 540S520 470 200 600Z"/>
-
-    <!-- Montañas lejanas -->
-    <path fill="#13234a" d="M0 700 180 560 300 630 470 470 620 610 760 520 920 640 1080 500 1250 620 1400 540 1600 650V1000H0Z"/>
-    <path fill="url(#monte)" d="M0 760 140 660 260 720 420 580 560 700 700 640 880 760 1040 610 1200 730 1360 650 1600 760V1000H0Z"/>
-    <path fill="url(#nieve)" opacity=".9" d="M420 580 470 625 445 622 430 640 405 615 380 632ZM1040 610 1085 650 1060 646 1045 664 1022 642 1000 655ZM1360 650 1395 680 1376 678 1362 692 1345 676 1330 684Z"/>
-
-    <!-- Colina de nieve en primer plano -->
-    <path fill="url(#suelo)" d="M0 860C260 790 520 780 800 815S1340 860 1600 800V1000H0Z"/>
-
-    <!-- Pinos -->
-    <g fill="#08112a">
-      <use href="#pino" transform="translate(120 860) scale(1.25)"/>
-      <use href="#pino" transform="translate(205 880) scale(.95)"/>
-      <use href="#pino" transform="translate(290 850) scale(1.1)"/>
-      <use href="#pino" transform="translate(1290 845) scale(1.2)"/>
-      <use href="#pino" transform="translate(1385 860) scale(.9)"/>
-      <use href="#pino" transform="translate(1470 830) scale(1.35)"/>
-    </g>
-    <g fill="#eaf1f8" opacity=".55">
-      <path d="M120 710 132 735H108ZM290 718 302 740H278ZM1290 700 1303 726H1277ZM1470 668 1484 696H1456Z"/>
-    </g>
-
-    <!-- Cabaña con la ventana encendida -->
-    <g transform="translate(1035 812)">
-      <ellipse cx="40" cy="12" rx="170" ry="70" fill="url(#halo)" class="luz"/>
-      <path fill="#0b1530" d="M-40-70H120V10H-40Z"/>
-      <path fill="#152450" d="M120-70 150-48V10H120Z"/>
-      <path fill="#dfe9f5" d="M-62-66 40-140 172-56 158-46 40-124-50-56Z"/>
-      <path fill="#0b1530" d="M-50-56 40-124 158-46 150-48 120-70H-40Z"/>
-      <rect x="92" y="-150" width="16" height="40" fill="#0b1530"/>
-      <rect x="88" y="-156" width="24" height="8" fill="#dfe9f5"/>
-      <rect x="-12" y="-46" width="40" height="34" rx="2" fill="#ffc96b" class="luz"/>
-      <path d="M8-46V-12M-12-29H28" stroke="#0b1530" stroke-width="3"/>
-      <rect x="58" y="-40" width="34" height="50" fill="#1a2b57"/>
-      <path fill="#c9d7ea" d="M-70 10H170L190 24H-90Z"/>
-      <path fill="none" stroke="#a3b4cc" stroke-opacity=".5" stroke-width="3" stroke-linecap="round" d="M100-160c-10-20 14-26 4-48s12-30 4-46"/>
-    </g>
-  </svg>
 
   <div class="texto">
     <p class="kicker" data-t="hero_kicker">Editorial de relatos, desde el norte</p>
@@ -163,7 +74,7 @@
 
 <!-- ================= COLECCIONES ================= -->
 <style>
-.colecciones { background: linear-gradient(to bottom, #2a3b60 0, #101c3a 90px, var(--noche) 340px); }
+.colecciones { background: var(--noche); border-top: 1px solid var(--linea); }
 .colecciones .cabeza { margin-bottom: 44px; }
 .libros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .libro {
@@ -184,6 +95,7 @@
 .libro .lista .anio { color: var(--niebla); font-size: 13px; white-space: nowrap; }
 .pronto { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--niebla); margin-top: auto; }
 .pronto::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--aurora); box-shadow: 0 0 12px var(--aurora); animation: titila 2.4s infinite; }
+@keyframes titila { 50% { opacity: .25; } }
 .l-infancia { --c1: #1d3a6b; --c2: #0f1f40; }
 .l-adolescencia { --c1: #3a2350; --c2: #150f2e; }
 .l-paralelas { --c1: #114a4a; --c2: #0a1e2c; }
@@ -283,7 +195,7 @@
 
 <!-- ================= EDITORIAL ================= -->
 <style>
-.editorial { background: radial-gradient(80% 60% at 50% 100%, rgba(111, 242, 193, .10), transparent 70%), var(--noche); text-align: center; }
+.editorial { background: var(--noche); text-align: center; }
 .editorial .dentro { max-width: 820px; }
 .cita { font: italic 500 clamp(32px, 5vw, 52px)/1.1 var(--serif); margin: 10px 0 28px; text-wrap: balance; }
 .cita::before, .cita::after { color: var(--aurora); }

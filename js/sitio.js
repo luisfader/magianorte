@@ -1,35 +1,7 @@
-/* Magia del Norte — portada: estrellas, idioma y catálogo de historias. */
+/* Magia del Norte — portada: idioma y catálogo de historias. */
 {
-  const NS = "http://www.w3.org/2000/svg";
   let lang = MN_idioma();
   let historias = [];
-
-  // Estrellas del cielo (generadas una vez, con semilla fija para que no "salten")
-  const cielo = document.getElementById("estrellas");
-  if (cielo) {
-    let s = 7;
-    const azar = () => (s = (s * 9301 + 49297) % 233280) / 233280;
-    for (let i = 0; i < 170; i++) {
-      const c = document.createElementNS(NS, "circle");
-      c.setAttribute("cx", (azar() * 1600).toFixed(1));
-      c.setAttribute("cy", (azar() * 620).toFixed(1));
-      c.setAttribute("r", (azar() * 1.5 + 0.3).toFixed(2));
-      c.setAttribute("fill", "#eaf1f8");
-      c.setAttribute("opacity", (azar() * 0.6 + 0.3).toFixed(2));
-      if (i % 5 === 0) {
-        c.setAttribute("class", "titila");
-        c.style.animationDelay = (azar() * 4).toFixed(2) + "s";
-      }
-      cielo.appendChild(c);
-    }
-  }
-
-  // En pantallas estrechas el encuadre se desplaza hacia la cabaña
-  const escena = document.getElementById("escena");
-  const estrecho = matchMedia("(max-width: 600px)");
-  const encuadre = () => escena && escena.setAttribute("viewBox", estrecho.matches ? "800 0 700 1000" : "0 0 1600 1000");
-  estrecho.addEventListener ? estrecho.addEventListener("change", encuadre) : estrecho.addListener(encuadre);
-  encuadre();
 
   // Cabecera sólida al bajar
   const cab = document.getElementById("cab");
