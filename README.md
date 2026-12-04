@@ -3,7 +3,9 @@
 Editorial de relatos de **Luis Fader** · **Роберт Фадер** · **Roberto Fader** · **Robert Fader**.
 Sitio estático (HTML + CSS + JS, sin compilación), listo para GitHub Pages.
 
-Idiomas: español (`es`), ruso (`ru`), italiano (`it`), inglés (`en`) y serbio (`sr`, alfabeto latino).
+Idiomas: español (`es`), ruso (`ru`), italiano (`it`), inglés (`en`) y serbio (`sr`).
+
+El serbio de Magia del Norte va siempre en **alfabeto latino** (latinica). Es a propósito: Litfader (litmir) publica en serbio cirílico, y Magia del Norte, la editorial rival, en latino.
 
 ## Estructura
 
