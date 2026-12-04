@@ -1,0 +1,89 @@
+/* VOICE: callado, nocturno, de cuento contado junto al fuego.
+   IDEA: una cabaña en el norte, de noche, con la ventana encendida: allí se escriben las historias.
+   PICTURE: cielo polar con aurora, montañas nevadas, pinos y la cabaña iluminada.
+   COLOUR and TYPE: noche azul profunda, nieve, aurora verde-hielo y la luz cálida de la ventana; Cormorant Garamond + Manrope, Lora para leer.
+   LAYOUT: portada a pantalla completa, colecciones como tres libros, autor, editorial y pie nevado. */
+
+:root {
+  color-scheme: dark;
+  --noche: #060b18;
+  --noche2: #0b1530;
+  --nieve: #eaf1f8;
+  --niebla: #a3b4cc;
+  --aurora: #6ff2c1;
+  --hielo: #8fd8ff;
+  --ventana: #ffc96b;
+  --linea: rgba(234, 241, 248, .14);
+  --vidrio: rgba(14, 26, 54, .55);
+  --serif: "Cormorant Garamond", "Cormorant", Georgia, serif;
+  --sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --lectura: "Lora", Georgia, serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  margin: 0; background: var(--noche); color: var(--nieve);
+  font: 16px/1.6 var(--sans); overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img, svg { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--aurora); outline-offset: 3px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+/* ---------- Cabecera ---------- */
+.cab {
+  position: fixed; inset: 0 0 auto; z-index: 20;
+  display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+  padding: 14px max(5vw, 16px);
+  background: linear-gradient(to bottom, rgba(6, 11, 24, .92), rgba(6, 11, 24, 0));
+  transition: background .3s;
+}
+.cab.solida { background: rgba(6, 11, 24, .9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linea); }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto; }
+.logo svg { width: 38px; height: 38px; flex: none; }
+.logo b { font: 600 22px/1 var(--serif); letter-spacing: .01em; display: block; }
+.logo small { font-size: 12px; color: var(--niebla); display: block; margin-top: 3px; }
+.menu { display: flex; gap: 4px; flex-wrap: wrap; }
+.menu a { text-decoration: none; font-size: 14px; color: var(--niebla); padding: 10px 12px; border-radius: 999px; }
+.menu a:hover { color: var(--nieve); background: rgba(255, 255, 255, .06); }
+.idiomas { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--linea); border-radius: 999px; background: rgba(6, 11, 24, .5); }
+.idiomas button {
+  font: 600 12px/1 var(--sans); color: var(--niebla); background: none; border: 0;
+  min-width: 38px; min-height: 34px; border-radius: 999px; cursor: pointer; text-transform: uppercase;
+}
+.idiomas button[aria-pressed="true"] { background: var(--nieve); color: var(--noche); }
+@media (max-width: 760px) { .menu { display: none; } }
+@media (max-width: 480px) {
+  .cab { gap: 10px; padding: 10px 12px; }
+  .logo small { display: none; }
+  .logo b { font-size: 19px; }
+  .logo svg { width: 32px; height: 32px; }
+  .idiomas button { min-width: 32px; font-size: 11px; }
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px;
+  border-radius: 999px; font: 600 15px/1 var(--sans); text-decoration: none; transition: transform .2s, background .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-luz { background: var(--nieve); color: var(--noche); box-shadow: 0 0 40px rgba(111, 242, 193, .25); }
+.btn-borde { border: 1px solid rgba(234, 241, 248, .35); color: var(--nieve); }
+.btn-borde:hover { background: rgba(255, 255, 255, .06); }
+
+/* ---------- Bandas y títulos comunes ---------- */
+.banda { padding: clamp(64px, 9vw, 120px) max(5vw, 16px); position: relative; }
+.dentro { max-width: 1180px; margin: 0 auto; }
+.runa { font: 400 28px/1 var(--serif); color: var(--aurora); opacity: .8; display: block; margin-bottom: 14px; }
+h2.tit { font: 600 clamp(36px, 5vw, 52px)/1.05 var(--serif); margin: 0 0 12px; text-wrap: balance; }
+.sub { color: var(--niebla); font-size: 17px; margin: 0; max-width: 60ch; }
+
+/* ---------- Pie ---------- */
+.pie {
+  padding: 56px max(5vw, 16px) 40px; border-top: 1px solid var(--linea);
+  background: linear-gradient(to bottom, var(--noche), #040810);
+  color: var(--niebla); font-size: 14px;
+}
+.pie .dentro { display: flex; flex-wrap: wrap; gap: 18px 40px; align-items: center; justify-content: space-between; }
+.pie .logo b { color: var(--nieve); }
