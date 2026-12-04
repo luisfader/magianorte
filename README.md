@@ -10,7 +10,7 @@ El serbio de Magia del Norte va siempre en **alfabeto latino** (latinica). Es a 
 ## Estructura
 
 ```
-index.html            Portada: colecciones, autor, editorial
+index.html            Portada: catálogo de libros, autor, editorial
 lector.html           Lector de historias (lector.html?id=ID&lang=es)
 css/estilo.css        Estilos comunes
 js/i18n.js            Todos los textos de la interfaz en los 5 idiomas
