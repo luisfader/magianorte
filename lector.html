@@ -114,6 +114,8 @@
   function formatear(txt) {
     return txt.replace(/\r/g, "").split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean).map((b) => {
       if (/^(\*\s*){3,}$/.test(b)) return '<div class="sep">✦✦✦</div>';
+      const imagen = b.match(/^!\[([^\]\n]*)\]\((historias\/[a-z0-9_-]+\/ilustraciones\/[a-z0-9_-]+\.jpg)\)$/);
+      if (imagen) return `<img src="${esc(imagen[2])}" alt="${esc(imagen[1])}" style="display:block;width:100%;height:auto;border-radius:4px;margin:1.5em auto">`;
       if (b.startsWith("## ")) return "<h2>" + esc(b.slice(3)) + "</h2>";
       return "<p>" + esc(b).replace(/\n/g, "<br>") + "</p>";
     }).join("");

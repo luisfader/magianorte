@@ -8,6 +8,8 @@
 
 ## Prólogo · 1526
 
+![Una pastora levanta la vista del huso al ver caer una estrella sobre los cerros.](historias/conflicto/ilustraciones/prologo.jpg)
+
 La chica tenía dieciséis años y estaba cuidando las llamas en el cerro cuando vio caer la estrella.
 
 Era la hora en que el sol ya se ha ido pero el cielo todavía no se ha decidido a oscurecer, esa hora azul en la que los pastores dicen que los muertos salen a mirar sus antiguas tierras. Ella estaba sentada sobre una piedra, hilando lana con un huso de madera, cuando el cielo hizo un ruido. No un trueno. Un ruido como de tela que se rasga, pero enorme, como si alguien hubiera agarrado el cielo de las dos puntas y lo hubiera partido.
@@ -75,6 +77,8 @@ Se llamaba Juan.
 ## Primera parte: La estrella
 
 ## 1. Los cuadernos negros
+
+![Juan VIII registra sus observaciones en un cuaderno negro.](historias/conflicto/ilustraciones/capitulo-01.jpg)
 
 Juan VIII no era el octavo de nada.
 
@@ -177,6 +181,8 @@ Renunció al instituto. Vendió el departamento de la ciudad. Con el dinero de l
 Y debajo del galpón, a lo largo de diez años, con la ayuda de dos albañiles bolivianos que nunca hicieron preguntas y de un ingeniero ruso que conoció en un congreso en Lima y que se convirtió en el mejor amigo de su vida, construyó la base.
 
 ## 2. La hija del loco
+
+![Shelina guarda la carta que le entrega su padre.](historias/conflicto/ilustraciones/capitulo-02.jpg)
 
 Shelina aprendió a manejar a los once años.
 
@@ -346,6 +352,8 @@ Ella la guardó en el bolsillo interno de la campera. No la abrió. Iba a pasar 
 
 ## 3. La noche que el cielo se partió
 
+![Shelina observa desde la meseta cómo se parte el cielo.](historias/conflicto/ilustraciones/capitulo-03.jpg)
+
 El viernes a la tarde, Shelina cargó el jeep.
 
 Agua, veinte litros. Comida para una semana. Mantas. Una muda de ropa de hombre de talle mediano, de su padre, que le iba a quedar grande o chica a quien fuera que saliera de lo que fuera que cayera. Botiquín. La radio de onda corta. El rifle de cerrojo con dos cajas de balas. Un termo de café. Una linterna, aunque su padre le había dicho que no la prendiera.
@@ -421,6 +429,8 @@ Se había visto desde tres provincias y desde dos países vecinos. Había dejado
 Las condiciones nunca lo iban a permitir. Pero eso todavía no lo sabía nadie.
 
 ## 4. El huevo
+
+![Shelina espera junto al huevo en el fondo del cráter.](historias/conflicto/ilustraciones/capitulo-04.jpg)
 
 Shelina dejó el jeep al pie de la loma y subió caminando.
 
@@ -559,6 +569,8 @@ Hubo un silencio largo del otro lado. Después:
 «Eso es lo que me temía.»
 
 ## 5. La pared roja
+
+![Shelina y Lando contemplan las fotocopias anotadas en rojo.](historias/conflicto/ilustraciones/capitulo-05.jpg)
 
 La base secreta de Juan VIII no era gran cosa por fuera.
 
@@ -790,6 +802,8 @@ Se quedaron callados hasta que el cielo empezó a aclarar.
 
 ## 6. Las puertas
 
+![Juan escucha en la radio las noticias que llegan del exterior.](historias/conflicto/ilustraciones/capitulo-06.jpg)
+
 Las puertas se abrieron un martes.
 
 No fue en un solo lugar. Fue en todos.
@@ -867,6 +881,8 @@ La mañana del cuarto día, Juan apagó la radio, se sacó los auriculares, guar
 ## Segunda parte: El camino
 
 ## 7. La espada
+
+![Lando descubre la espada en la caja de madera del jeep.](historias/conflicto/ilustraciones/capitulo-07.jpg)
 
 Salieron los tres en el jeep a las siete de la mañana: Shelina al volante, Juan de acompañante con un mapa abierto sobre las rodillas, Lando atrás, entre las mochilas, los bidones de agua y una caja larga de madera que Juan había subido del cuarto piso de la base con mucho esfuerzo y que había puesto en el asiento trasero sin explicar qué era.
 
@@ -975,6 +991,8 @@ Lando se quedó callado un rato largo.
 —Entonces vas a hacer lo que tengas que hacer igual, sin razones. Como casi todo el mundo. —Juan sonrió apenas—. No es tan terrible. La mayoría de la gente vive así.
 
 ## 8. La quebrada
+
+![El jeep se interna entre las paredes rojas de la quebrada.](historias/conflicto/ilustraciones/capitulo-08.jpg)
 
 Los atacaron en una quebrada, a media tarde.
 
@@ -1088,6 +1106,8 @@ En algún momento, sin darse cuenta, le agarró la mano a Lando por encima del c
 
 ## 9. La apacheta
 
+![Shelina y Lando despiden a Juan junto a la apacheta.](historias/conflicto/ilustraciones/capitulo-09.jpg)
+
 Lo enterraron al día siguiente, al atardecer.
 
 Les llevó todo el día encontrar el lugar. Shelina no quería enterrarlo en la quebrada, ese lugar oscuro y estrecho donde había muerto. Quería un lugar abierto. Un lugar desde donde se viera lejos. Un lugar que a él le hubiera gustado.
@@ -1185,6 +1205,8 @@ Se quedó mirando el fuego un rato más. Y después dijo algo que Lando iba a re
 —Ahora no lo hago por él. Ahora es mío.
 
 ## 10. Elinor
+
+![Humbert llega en moto a la plaza abandonada de Elinor.](historias/conflicto/ilustraciones/capitulo-10.jpg)
 
 Llegaron a Elinor dos días después.
 
@@ -1303,6 +1325,8 @@ Lando, que casi nunca sonreía, sonrió apenas. Fue una sonrisa chica, torcida, 
 —Puede ser —dijo Lando.
 
 ## 11. La veta azul
+
+![La veta azul ilumina a Lando y Shelina en la mina.](historias/conflicto/ilustraciones/capitulo-11.jpg)
 
 Humbert los llevó a la mina esa misma tarde.
 
@@ -1423,6 +1447,8 @@ Lando la miró.
 Se quedaron así hasta que amaneció, aunque a un kilómetro de profundidad no había manera de saberlo.
 
 ## 12. La radio del norte
+
+![Shelina transmite desde un puesto de pastores.](historias/conflicto/ilustraciones/capitulo-12.jpg)
 
 Juan había dejado un plan para eso también.
 
@@ -1588,6 +1614,8 @@ Pero las ideas, a veces, son lo más difícil de matar.
 
 ## 13. Yana
 
+![Yana espera en la baranda del puente partido.](historias/conflicto/ilustraciones/capitulo-13.jpg)
+
 La encontraron en un puente roto sobre un río seco, el undécimo día después de Elinor.
 
 El camino hacia el norte cruzaba una zona de quebradas profundas, de ríos que solamente tenían agua en verano, cuando se derretía la nieve de la cordillera. El puente era de hierro, de los que construyeron los ingleses para el ferrocarril a principios del siglo veinte, y se había partido por la mitad. Las dos mitades colgaban sobre el cauce seco como dos brazos que no se alcanzaban a tocar.
@@ -1744,6 +1772,8 @@ Lando se quedó mirando su espalda. Después miró a Shelina, del otro lado del 
 
 ## 14. Los que parpadean despacio
 
+![Lando abraza a una de las niñas rescatadas.](historias/conflicto/ilustraciones/capitulo-14.jpg)
+
 Viajaron once días hacia el norte. Hubo de todo.
 
 ***
@@ -1848,6 +1878,8 @@ Llevaron a los chicos a Villa Encarnación, donde Humbert sabía que había un r
 
 ## 15. La iglesia de las langostas
 
+![Yana escucha el enjambre que se acerca sobre la pampa.](historias/conflicto/ilustraciones/capitulo-15.jpg)
+
 Al séptimo día vino la tormenta.
 
 Estaban cruzando una pampa alta, una llanura inmensa a cuatro mil metros de altura, sin un árbol, sin una casa, sin nada, cuando Yana se paró en seco en el medio del camino y levantó la cabeza.
@@ -1937,6 +1969,8 @@ Shelina la miró durante un largo rato.
 Después se dio vuelta y caminó hacia el jeep, y no miró más.
 
 ## 16. Noches de ruta
+
+![Lando descansa la cabeza en el hombro de Shelina al amanecer.](historias/conflicto/ilustraciones/capitulo-16.jpg)
 
 Hubo también otras cosas. Cosas más chicas.
 
@@ -2088,6 +2122,8 @@ Y Shelina dejó que se quedara ahí.
 
 ## 17. La cara de la montaña
 
+![Las sombras de la montaña dibujan una cara sobre Máscara.](historias/conflicto/ilustraciones/capitulo-17.jpg)
+
 Máscara estaba en un valle alto, encerrado entre montañas, a casi cuatro mil quinientos metros sobre el nivel del mar.
 
 Llegaron una tarde de viento helado, después de cruzar un paso de cordillera donde el jeep se quedó sin fuerza y tuvieron que empujarlo los últimos doscientos metros, Lando adelante, Humbert y Shelina atrás, Yana guiando, mientras la moto subía sola, con Humbert corriendo al lado sosteniéndola del manubrio. Arriba del paso había nieve. Abajo, del otro lado, se abría el valle.
@@ -2175,6 +2211,8 @@ Lloró todo lo que no había llorado en la quebrada. Todo lo que no había llora
 Lando la miraba desde atrás. No se acercó. No dijo nada. Pero Humbert, que estaba a su lado, vio que tenía los puños apretados y los ojos brillantes.
 
 ## 18. Humanidad
+
+![Shelina contempla al gigante Humanidad en el hangar subterráneo.](historias/conflicto/ilustraciones/capitulo-18.jpg)
 
 El ascensor bajó seiscientos metros.
 
@@ -2312,6 +2350,8 @@ Petrovsky se cayó de rodillas. Se persignó a la manera ortodoxa, de derecha a 
 
 ## 19. El Ángel Supremo
 
+![Las cámaras del búnker captan la aparición del Ángel Supremo.](historias/conflicto/ilustraciones/capitulo-19.jpg)
+
 Esa misma noche, la montaña empezó a temblar.
 
 Estaban en el comedor del búnker, un salón de cemento con mesas largas de fórmica y un mural de cerámica en la pared que mostraba a obreros y científicos soviéticos marchando hacia un futuro luminoso. Petrovsky había calentado una sopa de lentejas de lata, la mejor comida que habían probado en semanas. Humbert estaba por la tercera porción. Yana comía en silencio. Lando no comía; estaba sentado en una punta de la mesa, mirando la pared, con la expresión de alguien que escucha algo que los demás no escuchan.
@@ -2377,6 +2417,8 @@ Petrovsky se persignó otra vez.
 Y se empezó a atar la trenza.
 
 ## 20. La desobediencia
+
+![Los dos gigantes se alzan juntos sobre la ciudad de Máscara.](historias/conflicto/ilustraciones/capitulo-20.jpg)
 
 Lando sacó a Humanidad del hangar a las dos de la mañana.
 
@@ -2542,6 +2584,8 @@ Y abajo, en la sala de control, Petrovsky dejó caer el micrófono.
 
 ## 21. Shelina
 
+![Shelina aprieta la mano de Lando junto al jeep volcado.](historias/conflicto/ilustraciones/capitulo-21.jpg)
+
 Lo que siguió fue el infierno.
 
 No un infierno metafórico. El infierno de verdad, o lo más parecido que Shelina iba a ver en su vida.
@@ -2677,6 +2721,8 @@ Pero esta vez sí le convencía.
 —Bueno —dijo ella, y le apretó la mano—. Entonces no me voy a morir. No me voy a perder eso.
 
 ## 22. El salto
+
+![Humbert salta en moto sobre el viaducto roto.](historias/conflicto/ilustraciones/capitulo-22.jpg)
 
 Yana y Humbert llegaron corriendo entre los escombros.
 
@@ -2960,6 +3006,8 @@ Y se siguió riendo hasta que se desmayó.
 
 ## 23. La cabeza de la Humanidad
 
+![Yana mira a Humanidad desde la torre de agua.](historias/conflicto/ilustraciones/capitulo-23.jpg)
+
 En el otro extremo de la ciudad, Yana escuchó el grito del Ángel.
 
 Estaba sobre el techo de la torre de agua con forma de cohete, el punto más alto de Máscara, adonde había llegado corriendo, saltando de techo en techo, perseguida por Humanidad. Estaba agotada. Le sangraba un brazo. Tenía el poncho desgarrado. Había corrido más de dos kilómetros por los techos de la ciudad, con un robot de setenta metros detrás, que la había estado a punto de agarrar seis veces.
@@ -3071,6 +3119,8 @@ Yana la miró.
 Y cerró los ojos.
 
 ## 24. La llave
+
+![Lando toma los mandos de Humanidad frente al abismo.](historias/conflicto/ilustraciones/capitulo-24.jpg)
 
 Quedaba Lando.
 
@@ -3235,6 +3285,8 @@ Lando no lo soltó.
 Y se tiró con él al pozo.
 
 ## 25. La luz
+
+![La luz azul revela la puerta en la oscuridad.](historias/conflicto/ilustraciones/capitulo-25.jpg)
 
 Cayeron durante mucho tiempo.
 
@@ -3552,6 +3604,8 @@ Shelina se rió y lloró al mismo tiempo. Le dolió la herida. Le dolió todo. N
 
 ## Epílogo · La apacheta
 
+![Los compañeros regresan a la apacheta de Juan.](historias/conflicto/ilustraciones/epilogo.jpg)
+
 Volvieron a buscar a Juan un mes después.
 
 Cuando Shelina pudo caminar, con una cicatriz larga en el costado que los médicos del hospital de Villa Encarnación cosieron con cuarenta y dos puntos y que le iba a quedar para siempre. Cuando Humbert pudo andar con muletas, con las dos piernas enyesadas hasta la cadera. Cuando Yana pudo volver a reírse sin que le dolieran las costillas, aunque todavía le dolían un poco, y la cicatriz de su pecho brillaba más débil que antes, pero brillaba.
@@ -3667,6 +3721,8 @@ Arriba, sobre la meseta, el cielo estaba lleno de estrellas.
 Ninguna se cayó esa noche.
 
 ## Posdata
+
+![Shelina lee la carta de su padre en la galería de la estancia.](historias/conflicto/ilustraciones/posdata.jpg)
 
 Mucho después, una tarde de primavera, sola en la galería, Shelina abrió por fin la carta.
 
