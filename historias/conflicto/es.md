@@ -882,11 +882,11 @@ Durante la primera hora nadie habló. La radio estaba prendida en una frecuencia
 
 Lando la abrió. Tenía dos trabas de bronce, oxidadas. Adentro, sobre un lecho de paja seca y una manta de lana vieja, había una espada.
 
-No era hermosa. No tenía piedras preciosas en la empuñadura, ni grabados en la hoja, ni un nombre antiguo inscrito en letras doradas. Era una espada simple, de hoja recta y ancha, de un metro de largo, con una guarda en cruz de hierro negro y una empuñadura forrada en cuero gastado, oscurecido por el uso. Pero el acero de la hoja tenía un color raro: no era plateado ni gris, sino de un azul grisáceo muy tenue, casi imperceptible, como el cielo de la meseta una hora antes del amanecer.
+No era hermosa. No tenía piedras preciosas en la empuñadura, ni grabados en la hoja, ni un nombre antiguo inscrito en letras doradas. Era una espada simple, de hoja recta y ancha, de un metro de largo, con una guarda en cruz de hierro negro y una empuñadura forrada en cuero gastado, oscurecido por el uso. Pero el acero de la hoja tenía un color extraño: no era plateado ni gris, sino de un azul grisáceo muy tenue, casi imperceptible, como el cielo de la meseta una hora antes del amanecer.
 
 Lando la sacó de la caja.
 
-En el momento en que la empuñadura le tocó la palma, sintió algo. Fue como un escalofrío que le subió por el brazo, pero no de frío, sino de reconocimiento. Como cuando uno escucha una canción que no recuerda haber escuchado nunca y sin embargo sabe cómo sigue. La espada pareció acomodarse en su mano, como si la hubieran hecho para ella. Como si lo conociera.
+En el momento en que la empuñadura le tocó la palma, sintió algo. Fue como un escalofrío que le subió por el brazo, pero no de frío, sino de reconocimiento. Como cuando uno escucha una canción que no recuerda haber escuchado nunca y sin embargo sabe cómo sigue. La espada pareció acomodarse en su mano, como si lo conociera.
 
 —La forjé hace quince años —dijo Juan, mirando el camino—. Con la única muestra de materia que pude sacar de Elinor. Un kilo y medio, mezclado en el acero. Me llevó seis meses encontrar un herrero que supiera hacer una espada de verdad, y otros seis convencerlo de que no estaba loco. —Se rió por lo bajo—. No lo convencí. Pero la hizo igual, porque le pagué bien.
 
@@ -1026,9 +1026,7 @@ Lando sí se movió.
 
 Bajó del jeep por la puerta de atrás, que estaba del lado de la pared, y tuvo que saltar. Tenía la espada en la mano. No la había sacado de la caja: la espada simplemente estaba en su mano, como si hubiera estado ahí siempre.
 
-No hizo ruido. No gritó. No corrió.
-
-Caminó.
+No gritó ni corrió. Caminó.
 
 El primer demonio se le tiró encima desde la pared, con los cuatro brazos abiertos y la boca abierta de lado a lado. Lando dio un paso al costado, un paso pequeño, casi elegante, y levantó la espada, y la criatura se partió al medio en el aire. No sangró. Donde la hoja la había tocado, la piel gris se volvió negra, y lo negro se extendió por todo el cuerpo en un segundo, como fuego en un papel, y lo que cayó al suelo no fue un cadáver sino un montón de ceniza que el viento de la quebrada empezó a dispersar.
 
@@ -1068,7 +1066,7 @@ Después se arrodilló al lado de Juan.
 
 Shelina lo vio desde el jeep. No se había movido. Seguía en el asiento del conductor, con las manos en el volante, con la cara llena de cortes y de vidrio y de sangre que no sentía.
 
-Lando se arrodilló al lado del cuerpo. Juan estaba boca arriba, sobre el ripio, con los brazos abiertos. Los anteojos se le habían caído y estaban a un metro, intactos, más sucios que nunca. Tenía los ojos abiertos, mirando el cielo, la franja de cielo azul que se veía entre las dos paredes de la quebrada. Su cara estaba tranquila. Casi en paz.
+Juan estaba boca arriba, sobre el ripio, con los brazos abiertos. Los anteojos se le habían caído y estaban a un metro, intactos, más sucios que nunca. Tenía los ojos abiertos, mirando el cielo, la franja de cielo azul que se veía entre las dos paredes de la quebrada. Su cara estaba tranquila. Casi en paz.
 
 Lando le cerró los ojos.
 
@@ -1168,9 +1166,9 @@ Hizo una pausa.
 
 El fuego crepitó.
 
-—¿Sabés qué fue lo último que me dijo? Antes de que saliera a buscarte. En la tranquera. Me dijo Shelina. Y yo le dije qué. Y abrió la boca, y la cerró, y la volvió a abrir. Y me dijo nada, manejá con cuidado. —Se le quebró la voz por primera vez—. Nada. Me iba a decir algo y me dijo nada.
+—¿Sabés qué fue lo último que me dijo? Antes de que saliera a buscarte. En la tranquera. Me dijo «Shelina». Y yo le dije «¿qué?». Y abrió la boca, y la cerró, y la volvió a abrir. Y me dijo «nada, manejá con cuidado». —Se le quebró la voz por primera vez—. Nada. Me iba a decir algo y me dijo nada.
 
-Lando no dijo nada. No sabía qué decir. Pero se levantó, dio la vuelta al fuego, y se sentó a su lado. No la tocó. Simplemente se sentó cerca.
+Lando no tenía nada que decir. Pero se levantó, dio la vuelta al fuego, y se sentó a su lado. No la tocó. Simplemente se sentó cerca.
 
 Shelina se metió la mano en el bolsillo interno de la campera. Ahí estaba la carta. Cerrada, con su nombre escrito con la letra chica de su padre. «Es para después. Si me pasa algo.»
 
@@ -1226,7 +1224,7 @@ El ruido se acercó. Rebotaba en las paredes de adobe, se multiplicaba, parecía
 
 Y apareció por la calle principal, levantando una nube de polvo.
 
-Era una moto vieja. Muy vieja. Shelina no supo reconocer la marca, porque la mitad de la moto parecía haber sido reemplazada por partes de otras motos, y la otra mitad estaba remendada con alambre, cinta aisladora y lo que parecía ser un pedazo de manguera de jardín. Tenía un caño de escape que soltaba humo negro, un tanque de nafta pintado a mano con llamas amarillas y rojas que alguna vez debieron verse amenazantes, y un asiento forrado con cuero de vaca, con pelo y todo.
+Era una moto vieja. Muy vieja. Era imposible reconocer la marca, porque la mitad de la moto parecía haber sido reemplazada por partes de otras motos, y la otra mitad estaba remendada con alambre, cinta aisladora y lo que parecía ser un pedazo de manguera de jardín. Tenía un caño de escape que soltaba humo negro, un tanque de nafta pintado a mano con llamas amarillas y rojas que alguna vez debieron verse amenazantes, y un asiento forrado con cuero de vaca, con pelo y todo.
 
 Arriba de la moto había un tipo.
 
@@ -1300,7 +1298,7 @@ Humbert los miró a los dos, alternativamente, varias veces. Después guardó el
 
 —Me parece —dijo— que podríamos hacer buen equipo. ¿No?
 
-Lando, que nunca sonreía, sonrió apenas. Fue una sonrisa chica, torcida, casi involuntaria. Shelina la vio y algo se le movió adentro del pecho.
+Lando, que casi nunca sonreía, sonrió apenas. Fue una sonrisa chica, torcida, casi involuntaria. Shelina la vio y algo se le movió adentro del pecho.
 
 —Puede ser —dijo Lando.
 
@@ -1342,7 +1340,7 @@ Lando se acercó. Despacio. Se paró frente a la veta. Levantó la mano.
 
 Y la apoyó.
 
-Shelina vio que se le cerraban los ojos. Vio que algo le pasaba por la cara, una expresión que no le había visto nunca: no era asombro, ni tristeza, ni curiosidad. Era otra cosa. Era algo parecido a la paz.
+Shelina vio que se le cerraban los ojos. Vio que algo le pasaba por la cara, una expresión que no le había visto nunca: no era asombro ni curiosidad, sino algo parecido a la paz.
 
 —¿Qué sentís? —le preguntó.
 
@@ -1414,7 +1412,7 @@ Shelina bajó a buscarlo a la madrugada. Lo encontró así, inmóvil, con la luz
 
 —Todos dicen que vine de las estrellas. Del cielo. Pero esta piedra también vino del cielo, y está acá abajo. Y yo la siento. Y siento lo que hay debajo de ella. —Se tocó el pecho—. ¿Y si soy de los dos lados? ¿Y si soy una puerta, más que una llave?
 
-Shelina se sentó a su lado. No supo qué contestarle. Le agarró la mano.
+Shelina se sentó a su lado y, en vez de contestarle, le agarró la mano.
 
 —No sé, Lando. No sé qué sos. —Hizo una pausa—. Pero sé que en la quebrada, cuando yo no me podía mover, vos te moviste. Y sé que le cerraste los ojos a mi papá. Y le limpiaste los anteojos. Eso no lo hace una puerta. Eso lo hace una persona.
 
@@ -1440,11 +1438,11 @@ La tercera era de lugares. Coordenadas. Cuevas, minas, depósitos, sótanos de i
 
 Y al final de las tres listas, una nota.
 
-Durante veinte años conocí a esta gente. A algunos en congresos, a otros en viajes, a otros por cartas, a otros por radio, de noche. Nunca les expliqué del todo para qué. A todos les dije lo mismo: "Si un día escuchás mi nombre por la radio, abrí la puerta." Algunos se rieron. Otros no. No sé cuántos van a contestar. No sé cuántos van a estar vivos. Pero es lo que hay.
+«Durante veinte años conocí a esta gente. A algunos en congresos, a otros en viajes, a otros por cartas, a otros por radio, de noche. Nunca les expliqué del todo para qué. A todos les dije lo mismo: “Si un día escuchás mi nombre por la radio, abrí la puerta”. Algunos se rieron. Otros no. No sé cuántos van a contestar. No sé cuántos van a estar vivos. Pero es lo que hay.
 
-Con materia de Elinor, cualquier herrero puede forjar un arma que funcione. No hace falta mucha: un puñado mezclado en el acero alcanza para una hoja. Lo difícil no es la materia. Lo difícil es que alguien prenda la fragua.
+»Con materia de Elinor, cualquier herrero puede forjar un arma que funcione. No hace falta mucha: un puñado mezclado en el acero alcanza para una hoja. Lo difícil no es la materia. Lo difícil es que alguien prenda la fragua.
 
-Shelina: vos tenés la voz más clara de los dos. Hablá vos.
+»Shelina: vos tenés la voz más clara de los dos. Hablá vos.»
 
 ***
 
@@ -1462,7 +1460,7 @@ Esa noche, Shelina sacó la radio de onda corta del jeep. La conectó a la bater
 
 Volvió a la primera.
 
-Tomó el micrófono. Le temblaban las manos. Las miró. Que el miedo no te mueva las manos. Respiró hondo. Dejó de temblar.
+Tomó el micrófono. Le temblaban las manos. Las miró. «Que el miedo no te mueva las manos.» Respiró hondo. Dejó de temblar.
 
 Apretó el botón.
 
@@ -1506,7 +1504,7 @@ Shelina agarró el micrófono con tanta fuerza que se le pusieron blancos los nu
 
 Al día siguiente contestaron tres frecuencias.
 
-Don Ramón de Tilcara, un herrero de setenta y cuatro años que había conocido a Juan en una feria de artesanías en 2009 y que le había vendido un cuchillo criollo; Juan le había pagado el doble y le había dicho si un día escuchás mi nombre por la radio, abrí la puerta, y don Ramón había pensado que era un loco simpático. Ahora tenía la fragua prendida desde hacía dos días, por las dudas.
+Don Ramón de Tilcara, un herrero de setenta y cuatro años que había conocido a Juan en una feria de artesanías en 2009 y que le había vendido un cuchillo criollo; Juan le había pagado el doble y le había dicho «si un día escuchás mi nombre por la radio, abrí la puerta», y don Ramón había pensado que era un loco simpático. Ahora tenía la fragua prendida desde hacía dos días, por las dudas.
 
 Las hermanas Quispe de Potosí, tres mujeres de entre cincuenta y sesenta años que trabajaban la plata como lo habían hecho sus abuelas y las abuelas de sus abuelas, y que sabían, porque se lo habían contado esas abuelas, de una galería en el Cerro Rico donde las paredes brillaban azul y donde nadie quería bajar porque se decía que ahí vivía el Tío, el diablo de las minas.
 
@@ -1862,7 +1860,7 @@ Escucharon. Al principio, nada. El viento. Después, muy lejos, un sonido.
 
 Era un zumbido. Grave, continuo, como el de un motor muy grande muy lejos. Como el de muchos motores. Como el de muchísimos motores.
 
-Y el ruido de sus alas era como el estruendo de muchos carros de caballos corriendo a la batalla.
+«Y el ruido de sus alas era como el estruendo de muchos carros de caballos corriendo a la batalla.»
 
 —Langostas —dijo Yana.
 
@@ -1880,7 +1878,7 @@ Yana señaló hacia el este. A unos cinco kilómetros, apenas visible, había al
 
 Fue una carrera desesperada. El jeep saltaba sobre la llanura a ochenta, a noventa, a cien kilómetros por hora, con el motor gritando. Humbert iba al lado con la moto, agachado sobre el manubrio, con las antiparras puestas y el pelo rojo flameando como una bandera. El zumbido crecía. Crecía. Se volvió un rugido. Shelina miró por el espejo retrovisor y vio la nube, que ya ocupaba medio cielo, una nube negra que tapaba el sol, y adentro de la nube, formas.
 
-Y el aspecto de las langostas era semejante a caballos preparados para la guerra; en las cabezas tenían como coronas de oro; sus caras eran como caras humanas; tenían cabello como cabello de mujer; sus dientes eran como de leones; tenían corazas como corazas de hierro; tenían colas como de escorpiones, y también aguijones.
+«Y el aspecto de las langostas era semejante a caballos preparados para la guerra; en las cabezas tenían como coronas de oro; sus caras eran como caras humanas; tenían cabello como cabello de mujer; sus dientes eran como de leones; tenían corazas como corazas de hierro; tenían colas como de escorpiones, y también aguijones.»
 
 Juan de Patmos no había exagerado. Si acaso, se había quedado corto.
 
@@ -1896,11 +1894,11 @@ Y las voces.
 
 Las langostas tenían caras humanas, y las caras humanas tenían bocas, y las bocas hablaban. Hablaban desde afuera, a través de las paredes, a través de la puerta. Decían nombres. Decían el nombre de Shelina, con la voz de su padre. Decían el nombre de Humbert, con la voz de su padre camionero. Decían el nombre de Yana, en una lengua que nadie hablaba desde hacía cuatrocientos años, con la voz de una mujer.
 
-Shelina. Shelina, hija. Abrí la puerta. Hace frío acá afuera. Abrime.
+«Shelina. Shelina, hija. Abrí la puerta. Hace frío acá afuera. Abrime.»
 
 Shelina se tapó los oídos. No sirvió. La voz se le metía igual, por la piel, por los huesos.
 
-Shelina, te quería decir algo. En la tranquera. ¿Te acordás? Te quería decir algo y no te lo dije. Abrí y te lo digo.
+«Shelina, te quería decir algo. En la tranquera. ¿Te acordás? Te quería decir algo y no te lo dije. Abrí y te lo digo.»
 
 Se levantó. No supo cuándo se había levantado. Estaba caminando hacia la puerta.
 
@@ -1914,7 +1912,7 @@ Era Lando.
 
 —Entonces no vayas.
 
-—Ya sé. —Le temblaban las manos. Las manos le temblaban por primera vez desde que tenía ocho años—. Pero es su voz, Lando. Es su voz.
+—Ya sé. —Le temblaban las manos, y esta vez no había manera de que dejaran de temblar—. Pero es su voz, Lando. Es su voz.
 
 Lando no le soltó el brazo. La llevó de vuelta al fondo de la capilla, al lado del altar, donde Yana estaba sentada en el piso con los ojos cerrados, cantando en voz baja una canción en una lengua que nadie entendía. La sentó. Se sentó a su lado.
 
@@ -1944,7 +1942,7 @@ Hubo también otras cosas. Cosas más chicas.
 
 Hubo una tarde entera de Humbert intentando enseñarle a Lando a manejar la moto.
 
-Fue en un llano de arena, al costado del camino, mientras Yana y Shelina cargaban agua de un arroyo. Humbert había insistido. Un caballero tiene que saber montar, había dicho. Y esta es mi yegua. Mi yegua de acero.
+Fue en un llano de arena, al costado del camino, mientras Yana y Shelina cargaban agua de un arroyo. Humbert había insistido. «Un caballero tiene que saber montar», había dicho. «Y esta es mi yegua. Mi yegua de acero.»
 
 Lando se subió a la moto con la misma seriedad con la que hacía todo. Humbert le explicó el embrague, el acelerador, los cambios, el freno de mano, el freno de pie. Lando escuchó todo con atención, asintiendo. Después aceleró.
 
@@ -2004,7 +2002,7 @@ Noches en las que Shelina hablaba por radio y Lando traducía, y el mundo entero
 
 Y noches en las que Lando hacía preguntas.
 
-Siempre tenía preguntas. Era como si cada día le trajera diez nuevas, y como si cada respuesta abriera otras veinte.
+Siempre tenía preguntas. Cada día le traía diez nuevas, y cada respuesta le abría otras veinte.
 
 —¿Por qué los demonios odian a los humanos? —preguntó una noche.
 
@@ -2038,7 +2036,7 @@ Yana se quedó callada un rato largo. El fuego crepitó. Humbert, que estaba med
 
 —Eso nunca lo supe, Lando —dijo Yana al final—. Hay preguntas que te vas a llevar sin contestar. Yo hace quinientos años que me llevo unas cuantas. Algunas pesan menos con el tiempo. Otras, más. Pero uno aprende a cargarlas.
 
-Lando lo pensó un rato largo. Miró el fuego. Miró las estrellas. Miró a Shelina, que se había quedado dormida con la cabeza apoyada en una mochila y la radio todavía prendida al lado, soltando estática bajito.
+Lando se quedó pensando. Miró el fuego. Miró las estrellas. Miró a Shelina, que se había quedado dormida con la cabeza apoyada en una mochila y la radio todavía prendida al lado, soltando estática bajito.
 
 Y después dijo algo que sorprendió a todos, incluso a él mismo.
 
@@ -2118,7 +2116,7 @@ No tenía expresión. Ni triste, ni alegre, ni enojada. Era una cara vacía. Una
 
 Abajo, en el fondo del valle, estaba la ciudad.
 
-Era una ciudad de cemento. Shelina nunca había visto nada parecido. Bloques de departamentos de cinco pisos, grises, idénticos, alineados en filas perfectas como fichas de dominó. Avenidas anchas, demasiado anchas para la cantidad de gente que alguna vez debió vivir ahí, con canteros centrales donde nunca había crecido nada. Una plaza enorme, cuadrada, con un pedestal vacío en el centro donde alguna vez había habido una estatua. Una estación de tren sin vías. Una torre de agua con forma de cohete. Un edificio largo y bajo con una antena parabólica enorme, oxidada, apuntando al cielo. Un cartel de chapa, descolorido, con letras en cirílico y en castellano: Colonia Científica Internacional "Amistad". Fundada en 1974.
+Era una ciudad de cemento. Shelina nunca había visto nada parecido. Bloques de departamentos de cinco pisos, grises, idénticos, alineados en filas perfectas como fichas de dominó. Avenidas anchas, demasiado anchas para la cantidad de gente que alguna vez debió vivir ahí, con canteros centrales donde nunca había crecido nada. Una plaza enorme, cuadrada, con un pedestal vacío en el centro donde alguna vez había habido una estatua. Una estación de tren sin vías. Una torre de agua con forma de cohete. Un edificio largo y bajo con una antena parabólica enorme, oxidada, apuntando al cielo. Un cartel de chapa, descolorido, con letras en cirílico y en castellano: «Colonia Científica Internacional Amistad. Fundada en 1974».
 
 No había nadie. Ni gente, ni demonios. Solamente viento.
 
@@ -2162,7 +2160,7 @@ No era una pregunta.
 
 —Sí —dijo Shelina.
 
-Petrovsky cerró los ojos. Se quedó así un largo rato, inmóvil, con los ojos cerrados, en la plataforma del ascensor. Después los abrió, dio dos pasos hacia adelante, y abrazó a Shelina.
+Petrovsky cerró los ojos. Se quedó así un largo rato, inmóvil, en la plataforma del ascensor. Después los abrió, dio dos pasos hacia adelante, y abrazó a Shelina.
 
 Fue un abrazo largo. De oso. Shelina desapareció adentro del sobretodo de lana, contra el pecho enorme del ruso, y sintió que el ruso temblaba, y sintió algo húmedo en la coronilla, y se dio cuenta de que estaba llorando.
 
@@ -2250,11 +2248,11 @@ Petrovsky no contestó enseguida.
 
 Petrovsky se quedó callado.
 
-—Tu papá pensaba que era un error —dijo—. Me lo dijo muchas veces. No le cargues todo, Dmitri. No le cargues lo peor. Un chico que solamente conoce la guerra no aprende a querer la paz. Aprende la guerra. —Petrovsky miró al robot—. Yo no lo escuché. Le dije que no era un chico. Que era una máquina.
+—Tu papá pensaba que era un error —dijo—. Me lo dijo muchas veces: «No le cargues todo, Dmitri. No le cargues lo peor. Un chico que solamente conoce la guerra no aprende a querer la paz. Aprende la guerra». —Petrovsky miró al robot—. Yo no lo escuché. Le dije que no era un chico. Que era una máquina.
 
 —¿Y qué dijo él?
 
-—Dijo: todas las máquinas son un poco chicos, Dmitri. Hacemos lo que hacemos a nuestra imagen. No podemos evitarlo. —Petrovsky se rió, una risa triste—. Es raro. Esa frase la había dicho yo primero. Años antes. Él me la devolvió.
+—Dijo: «Todas las máquinas son un poco chicos, Dmitri. Hacemos lo que hacemos a nuestra imagen. No podemos evitarlo». —Petrovsky se rió, una risa triste—. Es raro. Esa frase la había dicho yo primero. Años antes. Él me la devolvió.
 
 ***
 
@@ -2302,9 +2300,7 @@ Y Humanidad abrió los ojos.
 
 Los dos óvalos de vidrio oscuro se encendieron con una luz azul suave.
 
-Y la cabeza, despacio, muy despacio, con un sonido de engranajes que no se habían movido en treinta años, se inclinó hacia abajo.
-
-Y miró a Shelina.
+Y la cabeza, muy despacio, con un sonido de engranajes que no se habían movido en treinta años, se inclinó hacia abajo y miró a Shelina.
 
 Shelina no supo por qué la miró a ella. Había cuatro personas en el piso de la caverna: ella, Humbert, Yana, Petrovsky. Pero la cabeza del robot giró, y los ojos azules se posaron sobre ella, y se quedaron ahí.
 
