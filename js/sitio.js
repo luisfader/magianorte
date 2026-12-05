@@ -65,7 +65,8 @@
     const ul = document.getElementById("libros");
     if (!ul) return;
     if (buscar) buscar.placeholder = t.cat_buscar;
-    const todos = historias.slice()
+    // Solo los libros que existen en el idioma elegido.
+    const todos = historias.filter((h) => (h.idiomas || ["es"]).includes(lang))
       .sort((a, b) => (b.anio || 0) - (a.anio || 0) || enIdioma(a.titulo).localeCompare(enIdioma(b.titulo)));
     const lista = todos.filter((h) => !filtro || Object.values(h.titulo || {}).some((v) => String(v).toLowerCase().includes(filtro)));
     document.getElementById("cuenta").textContent = lista.length + " " + plural(lista.length, t);
@@ -82,7 +83,7 @@
     })() : "";
 
     if (!lista.length) {
-      ul.innerHTML = `<li class="vacio-cat">${esc(historias.length ? t.cat_vacio : t.vacio)}</li>`;
+      ul.innerHTML = `<li class="vacio-cat">${esc(todos.length ? t.cat_vacio : t.vacio)}</li>`;
       return;
     }
     ul.innerHTML = lista.map((h) => {
