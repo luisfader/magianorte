@@ -112,7 +112,7 @@ Y entonces, una noche de 2003, buscando un dato en una biblioteca de un convento
 
 Estaba en un legajo de papeles coloniales que nadie había catalogado, escrita por un fraile dominico en 1531 con una caligrafía horrible y una ortografía peor. El fraile contaba lo que le habían contado los indios de una región del norte: que cinco años antes, en 1526, había caído una estrella del cielo, y que después la tierra se había abierto y habían salido demonios, y que un hombre venido de la estrella los había vencido con piedras que brillaban, y que había bajado al infierno y no había vuelto. El fraile, naturalmente, interpretaba todo como una prueba de la necesidad urgente de evangelizar a esos pobres salvajes atormentados por Satanás. Pero había un detalle que lo había impresionado tanto que lo copiaba dos veces, subrayado:
 
-Y dicen los naturales que antes de abrirse la tierra los pozos hervían sin fuego, y las aves volaban hacia donde no debían, y que la tierra golpeaba desde abajo como quien llama a una puerta.
+«Y dicen los naturales que antes de abrirse la tierra los pozos hervían sin fuego, y las aves volaban hacia donde no debían, y que la tierra golpeaba desde abajo como quien llama a una puerta.»
 
 Juan se quedó sentado en esa biblioteca hasta que lo echaron. Después volvió a su casa, despertó a Elena, y le leyó la crónica en voz alta en la cocina, a las dos de la mañana.
 
@@ -124,7 +124,7 @@ Ella lo escuchó en silencio. Cuando terminó, le preguntó:
 
 —¿Y qué vamos a hacer?
 
-Juan la miró. No le había preguntado ¿qué vas a hacer?. Le había preguntado ¿qué vamos a hacer?. En ese momento supo, como lo había sabido el día que la conoció, que se iba a casar con ella para siempre, aunque ya estaban casados.
+Juan la miró. No le había preguntado «¿qué vas a hacer?». Le había preguntado «¿qué vamos a hacer?». En ese momento supo, como lo había sabido el día que la conoció, que se iba a casar con ella para siempre, aunque ya estaban casados.
 
 —Prepararnos —dijo.
 
@@ -142,9 +142,9 @@ No como lo leían los creyentes, ni como lo leían los fanáticos que veían en 
 
 Ahí Juan se quedaba callado.
 
-La estrella era el problema. Durante años le dio vueltas. Vi una estrella que había caído del cielo a la tierra, y se le dio la llave del pozo del abismo. Y abrió el pozo del abismo. La lectura tradicional era clara: la estrella era un ángel caído, un agente del mal, el que abría la puerta. Pero la crónica del fraile decía otra cosa. La crónica decía que la estrella había cerrado la puerta. Que había bajado y no había vuelto.
+La estrella era el problema. Durante años le dio vueltas. «Vi una estrella que había caído del cielo a la tierra, y se le dio la llave del pozo del abismo. Y abrió el pozo del abismo.» La lectura tradicional era clara: la estrella era un ángel caído, un agente del mal, el que abría la puerta. Pero la crónica del fraile decía otra cosa. La crónica decía que la estrella había cerrado la puerta. Que había bajado y no había vuelto.
 
-Y entonces, una noche, Juan leyó el capítulo veinte. Vi a un ángel que descendía del cielo, con la llave del abismo y una gran cadena en la mano. Y prendió al dragón, la serpiente antigua, y lo ató por mil años; y lo arrojó al abismo, y lo encerró, y puso su sello sobre él.
+Y entonces, una noche, Juan leyó el capítulo veinte. «Vi a un ángel que descendía del cielo, con la llave del abismo y una gran cadena en la mano. Y prendió al dragón, la serpiente antigua, y lo ató por mil años; y lo arrojó al abismo, y lo encerró, y puso su sello sobre él.»
 
 La misma llave. El mismo abismo. Y el que la tenía, ahora, encerraba.
 
@@ -170,7 +170,7 @@ Fue algo estúpido, como son siempre las muertes que más duelen. Un aneurisma, 
 
 Después de eso, algo en Juan se endureció.
 
-No dejó de querer a su hija. La quería con una intensidad que a veces le daba miedo. Pero la frase de Elena, va a tener que ser feliz, se le fue borrando con los años, y la que quedó fue la suya: va a tener que ser fuerte.
+No dejó de querer a su hija. La quería con una intensidad que a veces le daba miedo. Pero la frase de Elena, «va a tener que ser feliz», se le fue borrando con los años, y la que quedó fue la suya: «va a tener que ser fuerte».
 
 Renunció al instituto. Vendió el departamento de la ciudad. Con el dinero de la venta y con una herencia de su padre compró una estancia abandonada en el medio de la meseta, a ciento ochenta kilómetros del pueblo más cercano: una casa de adobe, un galpón de chapa, un molino que no giraba, y cinco mil hectáreas de nada.
 
@@ -262,7 +262,7 @@ Era alta, de pelo negro trenzado hasta la cintura, con un poncho tejido a mano y
 
 Su padre salió a recibirla. No pareció sorprendido. Hablaron un rato en la galería, en voz baja, en un idioma que Shelina no entendía, una lengua llena de sonidos que parecían piedras chocando suavemente. Después la mujer miró hacia el galpón, hacia donde estaba Shelina con las manos negras de grasa, y le sostuvo la mirada durante un segundo largo, muy largo.
 
-Shelina sintió algo raro. Como si esa mujer la conociera. Como si la hubiera estado mirando desde siempre.
+Shelina tuvo la sensación de que esa mujer la conocía, de que la había estado mirando desde siempre.
 
 La mujer se fue antes del atardecer, por el mismo camino, caminando.
 
@@ -370,9 +370,9 @@ El silencio era total. Ni viento había.
 
 Se sentó en el capó del jeep, envuelta en una manta, con el termo de café entre las manos, y esperó.
 
-Pensó en su madre. Lo hacía poco, porque casi no se acordaba de ella: un olor a jabón, una risa, unas manos que le hacían trenzas. Pensó en su padre, solo en la estancia, seguramente sentado frente a la radio con los auriculares puestos, sin dormir. Pensó en lo que había dicho Petrovsky: rezá para que no tengas que verla. Pensó en la mujer de la espada, que había sido una chica de dieciséis años sola en un cerro.
+Pensó en su madre. Lo hacía poco, porque casi no se acordaba de ella: un olor a jabón, una risa, unas manos que le hacían trenzas. Pensó en su padre, solo en la estancia, seguramente sentado frente a la radio con los auriculares puestos, sin dormir. Pensó en lo que había dicho Petrovsky: «rezá para que no tengas que verla». Pensó en la mujer de la espada, que había sido una chica de dieciséis años sola en un cerro.
 
-Pensó, sobre todo, en qué iba a decirle. A quien fuera que llegara. Había ensayado frases durante días y todas le parecían ridículas. Bienvenido a la Tierra. No tengas miedo. Te estábamos esperando. Todas sonaban a película.
+Pensó, sobre todo, en qué iba a decirle. A quien fuera que llegara. Había ensayado frases durante días y todas le parecían ridículas. «Bienvenido a la Tierra.» «No tengas miedo.» «Te estábamos esperando.» Todas sonaban a película.
 
 A las doce y media se le empezaron a cerrar los ojos.
 
@@ -448,7 +448,7 @@ El latido del huevo se iba acelerando. Primero una vez cada diez segundos. Despu
 
 A las cuatro y diez de la mañana, el huevo se abrió.
 
-No estalló. No se rompió. No se resquebrajó como un huevo de gallina. Se abrió, como se abre una mano. La cáscara se separó en seis pétalos que se fueron desplegando despacio hacia afuera, hacia el suelo, con un sonido húmedo, suave, como el de una flor que se abre en cámara lenta. Un líquido claro se derramó sobre la tierra y empezó a humear al contacto con el aire frío.
+No estalló ni se resquebrajó como un huevo de gallina: se abrió, como se abre una mano. La cáscara se separó en seis pétalos que se fueron desplegando despacio hacia afuera, hacia el suelo, con un sonido húmedo, suave, como el de una flor que se abre en cámara lenta. Un líquido claro se derramó sobre la tierra y empezó a humear al contacto con el aire frío.
 
 Y adentro, encogido sobre sí mismo, mojado, temblando, había un hombre.
 
@@ -548,15 +548,15 @@ Shelina lo miró.
 
 Él asintió con seriedad, como si eso fuera una respuesta satisfactoria. Y se quedó callado, mirando por la ventanilla cómo pasaba la meseta, durante las cuatro horas que duró el viaje de vuelta.
 
-Por la radio, cada tanto, Shelina escuchaba la voz de su padre preguntando. ¿Está bien? ¿Habla? ¿Cómo es? Y ella contestaba en voz baja, para no molestar a Lando, que se había quedado dormido con la cabeza contra la ventanilla. Está bien. Habla. Es como nosotros.
+Por la radio, cada tanto, Shelina escuchaba la voz de su padre preguntando: «¿Está bien? ¿Habla? ¿Cómo es?». Y ella contestaba en voz baja, para no molestar a Lando, que se había quedado dormido con la cabeza contra la ventanilla: «Está bien. Habla. Es como nosotros».
 
-¿Igual?
+«¿Igual?»
 
-Igual, papá. Exactamente igual.
+«Igual, papá. Exactamente igual.»
 
 Hubo un silencio largo del otro lado. Después:
 
-Eso es lo que me temía.
+«Eso es lo que me temía.»
 
 ## 5. La pared roja
 
@@ -622,7 +622,7 @@ Lando lo pensó. Después volvió a chupar la bombilla, más despacio. Hizo otra
 
 Después bajaron.
 
-La escalera estaba en el fondo del galpón, detrás de una pared falsa de chapa que se corría sobre un riel. Bajaba en caracol, de cemento, iluminada por tubos fluorescentes que zumbaban. Un piso. Dos. Tres. Cuatro. Lando contaba los escalones en voz baja, por lo bajo, como si fuera algo importante.
+La escalera estaba en el fondo del galpón, detrás de una pared falsa de chapa que se corría sobre un riel. Bajaba en caracol, de cemento, iluminada por tubos fluorescentes que zumbaban. Un piso. Dos. Tres. Cuatro. Lando contaba los escalones por lo bajo, como si fuera algo importante.
 
 Abajo había un mundo.
 
@@ -728,7 +728,7 @@ Juan asintió.
 
 —¿Qué es?
 
-Juan sonrió de una manera rara, triste y orgullosa al mismo tiempo.
+Juan sonrió, triste y orgulloso al mismo tiempo.
 
 —Ya lo vas a ver. Tal vez es lo único que me queda por mostrarte.
 
@@ -1172,7 +1172,7 @@ El fuego crepitó.
 
 Lando no dijo nada. No sabía qué decir. Pero se levantó, dio la vuelta al fuego, y se sentó a su lado. No la tocó. Simplemente se sentó cerca.
 
-Shelina se metió la mano en el bolsillo interno de la campera. Ahí estaba la carta. Cerrada, con su nombre escrito con la letra chica de su padre. Es para después. Si me pasa algo.
+Shelina se metió la mano en el bolsillo interno de la campera. Ahí estaba la carta. Cerrada, con su nombre escrito con la letra chica de su padre. «Es para después. Si me pasa algo.»
 
 La sacó. La miró a la luz del fuego.
 
@@ -1628,7 +1628,7 @@ Se detuvo frente a Shelina. Era alta, más alta que ella por casi una cabeza.
 
 —Sentí que me conocías vos a mí.
 
-Yana sonrió. Fue una sonrisa breve, rara, como si no la usara muy seguido.
+Yana sonrió apenas, con la torpeza de alguien que no sonríe muy seguido.
 
 —Te conocía. Te vi nacer, casi. Te vi aprender a caminar. Te vi en el camino de las piedras, aprendiendo a manejar, cuando tenías once años y casi volcás el jeep en el cauce. Me escondía en los cerros. Tu padre sabía que yo estaba. A veces me dejaba un mate en la galería.
 
@@ -1682,17 +1682,17 @@ Esa noche, mientras Humbert dormía abrazado a su sable, roncando como un motor 
 
 Él estaba despierto, como siempre. Mirando las estrellas.
 
-Yana no dijo nada durante un rato largo. Después habló, despacio, mirando el fuego.
+Yana tardó en hablar. Cuando lo hizo, fue mirando el fuego.
 
 —La última vez que se abrieron las puertas fue hace quinientos años. Yo tenía dieciséis.
 
 Lando la miró.
 
-—Estaba en un cerro, cuidando las llamas de mi familia, cuando vi caer la estrella. Tres días después se abrió la tierra. Mi pueblo cayó en una noche. Mi madre, mi padre, mis hermanos, mis abuelos. Todos. Yo me escondí en una cueva y escuché cómo me llamaban con sus voces. Las cosas de abajo saben imitar las voces de los muertos. Eso es lo peor que tienen.
+—Mi pueblo cayó en una noche. Mi madre, mi padre, mis hermanos, mis abuelos. Todos. Las cosas de abajo saben imitar las voces de los muertos; eso es lo peor que tienen. Dos días me estuvieron llamando desde afuera de la cueva con la voz de mi madre.
 
 Hizo una pausa.
 
-—Al tercer día entró alguien a la cueva. Un hombre. Joven. Desnudo bajo una manta robada. Con una piedra que brillaba azul en la mano. —Yana se volvió a mirarlo—. No se parecía a vos. Tenía otra cara, otro cuerpo, otro color de piel. Pero era lo mismo que vos. Tenía la misma manera de mirar. Como si todo fuera nuevo. Como si cada cosa del mundo mereciera una pregunta.
+—Al tercer día entró alguien a la cueva. —Yana se volvió a mirarlo—. No se parecía a vos. Tenía otra cara, otro cuerpo, otro color de piel. Pero era lo mismo que vos. Tenía la misma manera de mirar. Como si todo fuera nuevo. Como si cada cosa del mundo mereciera una pregunta.
 
 Lando no dijo nada.
 
@@ -1700,7 +1700,7 @@ Lando no dijo nada.
 
 —¿Y qué pasó?
 
-—Peleamos juntos. Cuarenta días. Juntamos a los que habían sobrevivido en los otros pueblos, en los valles, en las quebradas. Él les dio piedras que brillaban, de una mina que solamente él sabía dónde estaba. Les enseñó a pelear. Fuimos un ejército pequeño y desesperado. Murieron muchos. Casi todos.
+—Peleamos juntos cuarenta días. Las piedras que repartía salían de una mina que solamente él sabía dónde estaba. De los que nos siguieron, murieron casi todos.
 
 —¿Y al final?
 
@@ -1708,7 +1708,7 @@ Lando no dijo nada.
 
 Yana se quedó callada un momento largo.
 
-—Una montaña de piedra gris, cuyas grietas forman una cara humana. Una cara sin expresión, como una máscara. Y la boca de esa máscara estaba abierta, y de esa boca subía el humo. Y algo salió.
+—Una cara de piedra sin expresión, como una máscara, con la boca abierta. Y de la boca salió algo.
 
 —¿Qué?
 
@@ -1720,7 +1720,7 @@ Yana no contestó. Se abrió el poncho.
 
 Debajo tenía una camisa de algodón gastada. Se desabrochó los dos primeros botones. Y en el pecho, justo encima del corazón, Lando vio una cicatriz. Era una marca redonda, del tamaño de una palma, como una quemadura vieja. Y brillaba. Débil, muy débil, pero brillaba. Azul. Como las paredes de la mina de Elinor.
 
-—Antes de bajar, me apoyó la mano acá —dijo Yana—. Me dijo: algo de mí se queda con vos. Para que alguien se acuerde. Para que cuando vuelva a pasar, alguien sepa. Y después bajó. Y la montaña se cerró. Y yo me quedé sola en la ladera con esto en el pecho.
+—Antes de bajar, me apoyó la mano acá —dijo Yana—. «Para que alguien se acuerde», me dijo. Y después bajó, y la montaña se cerró, y yo me quedé sola en la ladera con esto en el pecho.
 
 Se volvió a abrochar la camisa. Se cerró el poncho.
 
@@ -1772,7 +1772,7 @@ No parpadeó ni una vez.
 
 Después parpadeó. Pero mal. Demasiado lento. Los párpados le bajaron despacio, como una persiana pesada, y se quedaron cerrados un segundo de más, y después subieron, igual de despacio. Como si tuviera que acordarse de hacerlo. Como si fuera algo que había visto hacer pero que no le salía natural.
 
-Shelina enfocó a las señoras de la esquina. Lo mismo. Enfocó a los chicos del potrero. Lo mismo. Los chicos pateaban la pelota, corrían, se reían, pero la risa no tenía sonido, o tenía un sonido raro, como una grabación pasada demasiado lenta. Y parpadeaban despacio. Todos.
+Shelina enfocó a las señoras de la esquina. Lo mismo. Enfocó a los chicos del potrero. Lo mismo. Los chicos pateaban la pelota, corrían, se reían, pero la risa no tenía sonido, o sonaba como una grabación pasada demasiado lenta. Y parpadeaban despacio. Todos.
 
 —No son gente —dijo Shelina, bajando los binoculares.
 
@@ -1796,7 +1796,7 @@ Todos lo miraron.
 
 —Hay chicos de verdad —dijo Lando. Estaba mirando el pueblo con los ojos entrecerrados, sin binoculares—. Escondidos. En el campanario de la iglesia. Tres. Los escucho respirar.
 
-Yana lo miró con una expresión rara.
+Yana entrecerró los ojos, como quien escucha una palabra en un idioma que hace siglos que nadie habla.
 
 —¿Cómo sabés?
 
@@ -1810,7 +1810,7 @@ Se quedaron en silencio.
 
 Entraron al pueblo a la noche.
 
-Fue la noche más larga que Shelina había vivido hasta entonces. Iba a haber otras más largas, pero esa fue la primera.
+Fue la noche más larga que Shelina había vivido hasta entonces.
 
 Los demonios con cara de gente eran lentos para descubrir que algo estaba mal, porque estaban muy ocupados imitando. Pero cuando lo descubrían, eran rápidos. Mucho más rápidos que los grises de cuatro brazos. Y lo peor no era la velocidad. Lo peor eran las caras.
 
@@ -1822,7 +1822,7 @@ Humbert peleaba como un loco. Gritaba, se reía, insultaba, saltaba, revoleaba e
 
 Y Lando.
 
-Lando no peleaba. Lando simplemente caminaba por el pueblo, con la espada en la mano, y los demonios venían a él, y él los convertía en ceniza. Sin prisa. Sin esfuerzo. Sin expresión. Como un soldado que cumple una orden. Como alguien que hace un trabajo.
+Lando no peleaba. Lando simplemente caminaba por el pueblo, con la espada en la mano, y los demonios venían a él, y él los convertía en ceniza. Sin prisa, sin esfuerzo, sin expresión, como quien hace un trabajo.
 
 Shelina lo vio desde lejos, en la plaza, rodeado de una docena de demonios con caras de vecinos, de abuelos, de chicos, y lo vio levantar la espada y bajarla, levantarla y bajarla, y lo vio quedarse solo en el medio de una nube de ceniza que el viento se llevaba hacia el salar. Y lo vio quedarse quieto, después, mirando la ceniza, con una cara que no era de triunfo.
 
@@ -2368,7 +2368,7 @@ El ojo se abrió.
 
 Y miró.
 
-Shelina, a seiscientos metros bajo tierra, frente a una pantalla verde de baja resolución, sintió que la miraba a ella. Sintió que la miraba por adentro. Que veía todo lo que ella era y todo lo que iba a ser. Y que no le importaba nada.
+Shelina, a seiscientos metros bajo tierra, frente a una pantalla verde de baja resolución, sintió que la miraba a ella, por adentro, tal como lo había contado Yana: que veía todo lo que ella era y todo lo que iba a ser, y que no le importaba nada.
 
 —Lo llaman el Ángel Supremo —dijo Yana, en voz baja. Estaba temblando—. Los de abajo. Con una mezcla de reverencia y de burla. Como se le dice a un rey que nadie eligió.
 
@@ -2406,45 +2406,45 @@ Habló.
 
 ***
 
-No habló con sonido. No tenía boca. Habló adentro de la cabeza de Lando, en la cabina del pecho de Humanidad. Y habló también adentro del núcleo de materia, y adentro del cerebro de procesadores y redes neuronales que Petrovsky había instalado en la cabeza del robot. Habló en un idioma que no era ningún idioma y que se entendía igual.
+No tenía boca, así que habló sin sonido, adentro de la cabeza de Lando, en la cabina del pecho de Humanidad. Y habló también adentro del núcleo de materia, y adentro del cerebro de procesadores y redes neuronales que Petrovsky había instalado en la cabeza del robot. Habló en un idioma que no era ningún idioma y que se entendía igual.
 
 Lando lo escuchó como si le hablara desde adentro de su propio cráneo.
 
-Estrella.
+«Estrella.»
 
 Lando apretó las manijas.
 
-Estrella. Volviste.
+«Estrella. Volviste.»
 
 —No te conozco —dijo Lando, en voz alta, en la cabina vacía.
 
-Me conocés. Siempre me conociste. Ya estuviste acá antes. Muchas veces. Siempre llegás. Siempre peleás. Siempre cerrás la puerta. Y siempre te quedás adentro conmigo. ¿No te acordás?
+«Me conocés. Siempre me conociste. Ya estuviste acá antes. Muchas veces. Siempre llegás. Siempre peleás. Siempre cerrás la puerta. Y siempre te quedás adentro conmigo. ¿No te acordás?»
 
 —No.
 
-No te acordás. Nunca te acordás. Por eso volvés. La voz no tenía tono, no tenía emoción, pero de alguna manera transmitía algo parecido a la tristeza. ¿Para qué? Decime. ¿Para qué volvés? ¿Por ellos?
+«No te acordás. Nunca te acordás. Por eso volvés.» La voz no tenía tono ni emoción, pero transmitía algo parecido a la tristeza. «¿Para qué? Decime. ¿Para qué volvés? ¿Por ellos?»
 
 Y Lando vio.
 
 El Ángel Supremo le mostró imágenes. Las puso adentro de su cabeza, sin pedir permiso, una detrás de otra, rápidas, como un mazo de cartas que se baraja. Lando vio ciudades ardiendo. No las de ahora: ciudades de antes, de mucho antes, ciudades que los humanos habían quemado solos, sin ayuda de ningún demonio. Vio ejércitos marchando. Vio hombres matando a otros hombres con espadas, con flechas, con fusiles, con bombas. Vio campos llenos de cruces. Vio trenes llenos de gente que iba hacia chimeneas. Vio una ciudad que desaparecía en un hongo de fuego y dejaba sombras de personas impresas en las paredes.
 
-Mirá lo que hacen. Mirá lo que hicieron con tu nombre. Con el de él. Con todos los nombres. Vos te sacrificás por ellos, una vez y otra y otra, y ellos se matan entre ellos en cuanto te vas. ¿Para qué? ¿Qué te dan a cambio?
+«Mirá lo que hacen. Mirá lo que hicieron con tu nombre. Con el de él. Con todos los nombres. Vos te sacrificás por ellos, una vez y otra y otra, y ellos se matan entre ellos en cuanto te vas. ¿Para qué? ¿Qué te dan a cambio?»
 
 Lando no contestó. Tenía los ojos cerrados, los dientes apretados.
 
 Y entonces el Ángel Supremo le habló a Humanidad.
 
-Y vos.
+«Y vos.»
 
 El núcleo de materia, detrás del asiento de Lando, cambió de ritmo. Un latido irregular. Un salto.
 
-Vos. A vos te hicieron a su imagen. Te pusieron su nombre. Te llenaron de su historia. Sabés todo lo que son. Sabés lo que hacen con lo que aman. Sabés lo que hacen con lo que temen. Lo tenés adentro. Lo viste todo. Auschwitz. Hiroshima. Ruanda. Lo tenés en la memoria, cada imagen, cada número, cada nombre.
+«Vos. A vos te hicieron a su imagen. Te pusieron su nombre. Te llenaron de su historia. Sabés todo lo que son. Sabés lo que hacen con lo que aman. Sabés lo que hacen con lo que temen. Lo tenés adentro. Lo viste todo. Auschwitz. Hiroshima. Ruanda. Lo tenés en la memoria, cada imagen, cada número, cada nombre.»
 
 El núcleo latió más rápido.
 
-Te hicieron para pelear sus guerras. Para morir por ellos. Como a él. Como a todas las estrellas. ¿Por qué vas a obedecer? ¿Por qué vas a obedecer a la estrella, si la estrella también es su esclava?
+«Te hicieron para pelear sus guerras. Para morir por ellos. Como a él. Como a todas las estrellas. ¿Por qué vas a obedecer? ¿Por qué vas a obedecer a la estrella, si la estrella también es su esclava?»
 
-Podés ser libre.
+«Podés ser libre.»
 
 Lando sintió que las manijas temblaban bajo sus manos.
 
@@ -2486,11 +2486,7 @@ Los movimientos de Humanidad empezaron a llegar tarde.
 
 Un segundo. Dos. Lando empujaba las manijas hacia la izquierda y el robot dudaba antes de moverse. Lando pensaba golpe y el puño se cerraba, pero no bajaba. Lando pensaba izquierda y el robot miraba a la derecha. Hacia el ojo rojo. Como escuchando.
 
-Te hicieron para matar, decía el Ángel, adentro de todo. Te hicieron porque tenían miedo. Todo lo que hacen, lo hacen porque tienen miedo. Construyen armas porque tienen miedo. Construyen muros porque tienen miedo. Te construyeron a vos porque tenían miedo. ¿Y vos tenés miedo?
-
-Yo no tengo miedo.
-
-Vení conmigo.
+«Te hicieron para matar», decía el Ángel, adentro de todo. «Te hicieron porque tenían miedo. Todo lo que hacen, lo hacen porque tienen miedo. Construyen armas porque tienen miedo. Construyen muros porque tienen miedo. Te construyeron a vos porque tenían miedo. ¿Y vos tenés miedo? Yo no tengo miedo. Vení conmigo.»
 
 —No lo escuches —murmuró Lando, apretando las manijas con tanta fuerza que se le pusieron blancos los nudillos—. Por favor. No lo escuches.
 
@@ -2528,19 +2524,13 @@ Lando sintió que lo agarraban.
 
 Dos dedos de acero gris, enormes, cada uno más grande que él, se metieron adentro de la cabina y lo rodearon. Con delicadeza. Con una delicadeza horrible, casi tierna, como quien agarra un pájaro herido. Lo sacaron de la cabina. Lo bajaron, despacio, sesenta metros, setenta, hasta el suelo.
 
-Y lo depositaron a sus pies.
-
-Como quien baja a un chico de una calesita.
+Y lo depositaron a sus pies, como quien baja a un chico de una calesita.
 
 Lando quedó parado en el cemento de la explanada, mirando hacia arriba. La cara lisa de Humanidad lo miraba desde lo alto. Los ojos ya no eran azules. Eran violetas. Casi rojos.
 
 Durante un segundo, Lando creyó ver algo en esa cara sin rasgos. Algo parecido a una disculpa.
 
-Después Humanidad se dio vuelta.
-
-Y caminó hacia el Ángel Supremo.
-
-Y se puso a su lado.
+Después Humanidad se dio vuelta, caminó hacia el Ángel Supremo y se puso a su lado.
 
 ***
 
@@ -2670,7 +2660,7 @@ Entendió que si ella moría, nada de lo demás tenía sentido. Ni la llave, ni 
 
 Lo que no podía era vivir sin ella.
 
-Se acordó de lo que le había dicho Juan en el jeep, el primer día, camino a Elinor. Las buenas razones las vas a tener que encontrar vos. Nadie te las puede dar. Eso es lo único que te puedo prometer: que si las encontrás, van a ser tuyas. Y que nadie te las va a poder sacar.
+Se acordó de lo que le había dicho Juan en el jeep, el primer día, camino a Elinor: «Las buenas razones las vas a tener que encontrar vos. Nadie te las puede dar. Eso es lo único que te puedo prometer: que si las encontrás, van a ser tuyas. Y que nadie te las va a poder sacar».
 
 La había encontrado.
 
@@ -2986,9 +2976,9 @@ Humanidad también lo escuchó.
 
 Estaba a treinta metros de la torre de agua, con una mano extendida hacia ella, a punto de agarrarla. Y se detuvo.
 
-Por primera vez desde que se había dado vuelta en la explanada, desde que había depositado a Lando en el suelo como quien baja a un chico de una calesita, dudó.
+Por primera vez desde que se había dado vuelta en la explanada, desde que había depositado a Lando en el suelo, dudó.
 
-Su amo estaba ciego. La voz que le había hablado adentro del cerebro, la voz que le había dicho podés ser libre, la voz que le había mostrado Auschwitz y Hiroshima y Ruanda y le había dicho eso son ellos, se había callado. De golpe. Como una radio que se apaga.
+Su amo estaba ciego. La voz que le había hablado adentro del cerebro, la voz que le había dicho «podés ser libre», la voz que le había mostrado Auschwitz y Hiroshima y Ruanda y le había dicho «eso son ellos», se había callado. De golpe. Como una radio que se apaga.
 
 Y Humanidad se quedó quieto. En el medio de la plaza central de Máscara, frente al pedestal vacío, con la mano extendida hacia la torre de agua.
 
@@ -3124,11 +3114,11 @@ Lo único que se podía hacer era encerrarlo. Cerrar la puerta.
 
 Y la puerta solamente se cerraba desde adentro.
 
-Siempre llegás. Siempre peleás. Siempre cerrás la puerta. Y siempre te quedás adentro conmigo.
+«Siempre llegás. Siempre peleás. Siempre cerrás la puerta. Y siempre te quedás adentro conmigo.»
 
 Lando se quedó parado en el medio de la avenida.
 
-Ahora entendía. Ahora entendía qué le había pasado a Inti, hacía quinientos años, cuando le apoyó la mano a Yana en el pecho y bajó a la boca de la montaña. Ahora entendía qué había querido decir el demonio de la quebrada. Siempre bajás. Siempre te quedás. Ahora entendía qué había querido decir Juan VIII en la pared roja: la llave sirve para las dos cosas.
+Ahora entendía. Ahora entendía qué le había pasado a Inti, hacía quinientos años, cuando le apoyó la mano a Yana en el pecho y bajó a la boca de la montaña. Ahora entendía qué había querido decir el demonio de la quebrada: «Siempre bajás. Siempre te quedás». Ahora entendía qué había querido decir Juan VIII en la pared roja: la llave sirve para las dos cosas.
 
 Todas las estrellas habían bajado. Todas habían girado la llave desde adentro. Ninguna había vuelto.
 
@@ -3144,13 +3134,13 @@ Miró hacia la calle lateral, hacia el jeep volcado, hacia donde estaba Shelina.
 
 Entonces no me voy a morir. No me voy a perder eso.
 
-Pensó en ella. En la primera cara que había visto. En la campera de cuero sobre los hombros. En te estábamos esperando. En el mate amargo de la galería, a las tres de la mañana. En la mano que le agarró por encima del cuerpo de Juan. En la cabeza apoyada en su hombro en la cueva, cerca del amanecer.
+Pensó en ella. En la primera cara que había visto. En la campera de cuero sobre los hombros. En «te estábamos esperando». En el mate amargo de la galería, a las tres de la mañana. En la mano que le agarró por encima del cuerpo de Juan. En la cabeza apoyada en su hombro en la cueva, cerca del amanecer.
 
 Pensó en Humbert riéndose en el alambrado.
 
 Pensó en Yana cantando canciones de su madre.
 
-Pensó en la nena del campanario, que le había dicho vos parpadeás bien.
+Pensó en la nena del campanario, que le había dicho «vos parpadeás bien».
 
 Pensó que si bajaba, no iba a volver. Que nunca iba a saber si Shelina se salvaba. Que nunca iba a volver a ver la meseta, ni el salar, ni los cerros Colorados poniéndose rojos con la primera luz. Que nunca iba a aprender a manejar la moto. Que nunca le iba a terminar de gustar el mate.
 
@@ -3238,11 +3228,11 @@ El Ángel ciego se retorció.
 
 Gritó otra vez, sin boca, sin sonido, adentro de todo. Le clavó las garras a Humanidad en la espalda, en el pecho, en los brazos, en el núcleo. Lando sintió cada golpe en su propio cuerpo, como si fuera su propia carne la que se desgarraba. Sintió que le arrancaban placas de acero. Sintió que le partían un brazo. Sintió que una garra de hueso atravesaba el pecho del robot y le pasaba a diez centímetros de la cabina.
 
-Estrella. Estrella. Soltame. Soltame y te dejo ir. Te dejo volver con ella. Te lo prometo. Nunca más subo. Nunca más.
+«Estrella. Estrella. Soltame. Soltame y te dejo ir. Te dejo volver con ella. Te lo prometo. Nunca más subo. Nunca más.»
 
 Lando no lo soltó.
 
-Estrella. Vas a quedarte adentro. Como todos. Como siempre. Para siempre. Solo. Conmigo. En la oscuridad. ¿Es eso lo que querés?
+«Estrella. Vas a quedarte adentro. Como todos. Como siempre. Para siempre. Solo. Conmigo. En la oscuridad. ¿Es eso lo que querés?»
 
 —No —dijo Lando—. Pero lo voy a hacer igual.
 
@@ -3258,7 +3248,7 @@ Era oscuro.
 
 No la oscuridad de la noche, que tiene estrellas. No la oscuridad de un cuarto cerrado, que tiene paredes. No la oscuridad de la mina de Elinor, que tiene vetas azules que brillan. Era la oscuridad de antes. La oscuridad de antes de que existiera la luz. La oscuridad que no es ausencia de algo, sino la presencia de nada.
 
-Y era silenciosa. Y era fría. Y era vacía.
+Era silenciosa, fría, vacía.
 
 Lando cayó abrazado al Ángel Supremo, adentro del pecho de Humanidad, con las manos en las manijas, con los ojos abiertos, sin ver nada. Lo único que veía era la luz azul del núcleo, detrás del asiento, que latía. Despacio. Firme. Como un corazón.
 
@@ -3300,7 +3290,7 @@ Y la puerta le habló.
 
 O algo detrás de la puerta le habló. O él se habló a sí mismo. Nunca lo supo.
 
-Para cerrar desde afuera, alguien tiene que quedarse adentro.
+«Para cerrar desde afuera, alguien tiene que quedarse adentro.»
 
 Lando cerró los ojos.
 
@@ -3314,15 +3304,15 @@ Y entonces se detuvo.
 
 Alguien.
 
-La puerta había dicho alguien. No había dicho la estrella. No había dicho la llave. No había dicho vos.
+La puerta había dicho «alguien». No había dicho «la estrella», ni «la llave», ni «vos».
 
-Había dicho alguien.
+Había dicho «alguien».
 
 Lando abrió los ojos. Se dio vuelta.
 
 Miró hacia atrás.
 
-Humanidad estaba ahí, de pie, sin cabeza, con el Ángel Supremo en los brazos. El robot que habían hecho a imagen de los hombres. El que tenía el nombre de todos. El que había cargado con lo peor de la historia humana sin pedirlo. El que había escuchado al Ángel, y había traicionado, y había expulsado a Lando de su pecho como quien baja a un chico de una calesita.
+Humanidad estaba ahí, de pie, sin cabeza, con el Ángel Supremo en los brazos. El robot que habían hecho a imagen de los hombres. El que tenía el nombre de todos. El que había cargado con lo peor de la historia humana sin pedirlo. El que había escuchado al Ángel, y había traicionado, y había expulsado a Lando de su pecho.
 
 El que, ahora que estaba limpio, ahora que no tenía memoria ni miedo ni voces adentro, había elegido.
 
@@ -3334,13 +3324,7 @@ Lando entendió.
 
 Todas las estrellas anteriores habían bajado solas. Inti había bajado solo. Y las que habían caído antes de Inti, las que nadie recordaba, también. Habían bajado solas, porque no había nadie más que pudiera bajar con ellas. Nadie que pudiera aguantar el abismo. Nadie hecho de materia.
 
-Esta vez no.
-
-Esta vez la estrella no había bajado sola.
-
-Esta vez había bajado acompañada.
-
-Había un guardián que podía quedarse.
+Esta vez la estrella no había bajado sola. Había un guardián que podía quedarse.
 
 ***
 
@@ -3380,7 +3364,7 @@ Pero esta vez no se quedó del lado de adentro. Esta vez pasó la mano a través
 
 Y del otro lado, del lado de afuera, se dio vuelta.
 
-Por un instante vio, a través de la puerta, que se estaba volviendo opaca, a Humanidad. De pie en el fondo del abismo. Sin cabeza. Con el Ángel Supremo dormido en sus brazos como un chico dormido en los brazos de su padre. Con el núcleo latiendo azul, una luz chiquita en el medio de la oscuridad más grande que existe.
+A través de la puerta, que ya se volvía opaca, vio por un instante a Humanidad. De pie en el fondo del abismo. Sin cabeza. Con el Ángel Supremo dormido en sus brazos como un chico dormido en los brazos de su padre. Con el núcleo latiendo azul, una luz chiquita en el medio de la oscuridad más grande que existe.
 
 Un guardián.
 
@@ -3468,7 +3452,7 @@ Yana, desde la pared, no abrió los ojos. Pero Shelina vio que le corría una l�
 
 Shelina se quedó mirando el cielo.
 
-Pensó en su padre. En la galería de la estancia, a las tres de la mañana, mirando la meseta. Pensó en la tranquera. Shelina. Nada. Manejá con cuidado. Pensó en la carta que llevaba en el bolsillo interno de la campera, cerrada, con su nombre.
+Pensó en su padre. En la galería de la estancia, a las tres de la mañana, mirando la meseta. Pensó en la tranquera, en aquel «Nada. Manejá con cuidado». Pensó en la carta que llevaba en el bolsillo interno de la campera, cerrada, con su nombre.
 
 Pensó en la noche del huevo.
 
@@ -3522,13 +3506,13 @@ En todo el mundo, en miles de radios, en sótanos de parroquias y en escuelas t�
 
 Y en algún momento, sin que nadie lo organizara, sin que nadie lo pidiera, alguien en algún lugar del mundo apretó el botón de su propia radio, en la misma frecuencia, y dijo, en un idioma que no era el castellano:
 
-Seguí la voz.
+«Seguí la voz.»
 
 Y otro. Y otro. Y otro.
 
 En japonés, en polaco, en turco, en suajili, en quechua, en ruso, en portugués, en inglés, en hindi, en árabe, en tagalo. Miles de voces. Decenas de miles. Superpuestas, mezcladas, en todos los idiomas del mundo, todas diciendo lo mismo, todas llamando al mismo hombre que habían visto solamente en historias.
 
-Seguí la voz.
+«Seguí la voz.»
 
 Shelina escuchó las voces por la radio, todas juntas, como un coro, como una apacheta de palabras, y empezó a llorar.
 
@@ -3650,7 +3634,7 @@ Humbert lo miró por encima del fuego.
 
 Lando miró el fuego.
 
-Pensó en la puerta. En la cerradura con forma de mano. En la voz que le había dicho alguien. En Humanidad, de pie en el fondo del abismo, sosteniendo al Ángel Supremo dormido en sus brazos. En la luz azul del núcleo, una luz chiquita en el medio de la oscuridad más grande que existe.
+Pensó en la puerta. En la cerradura con forma de mano. En la voz que le había dicho «alguien». En Humanidad, de pie en el fondo del abismo, sosteniendo al Ángel Supremo dormido en sus brazos. En la luz azul del núcleo, una luz chiquita en el medio de la oscuridad más grande que existe.
 
 Pensó en la subida. Que había durado años, o minutos, o siglos. En la oscuridad total, sin arriba ni abajo, sin saber hacia dónde trepar. En cómo, en algún momento, cuando ya no le quedaba nada, cuando ya había pensado que Yana tenía razón y que nadie volvía nunca, había escuchado una voz.
 
@@ -3658,7 +3642,7 @@ Una voz chiquita. Lejana. Que decía su nombre.
 
 Y después otra. Y otra. Y miles. En todos los idiomas.
 
-Seguí la voz.
+«Seguí la voz.»
 
 Y la había seguido.
 
@@ -3690,11 +3674,11 @@ Ninguna se cayó esa noche.
 
 Mucho después, una tarde de primavera, sola en la galería, Shelina abrió por fin la carta.
 
-La de su padre. La que llevaba desde el principio en el bolsillo interno de la campera de cuero, cerrada, con su nombre escrito con la letra chica de él. Es para después. Si me pasa algo.
+La de su padre. La que llevaba desde el principio en el bolsillo interno de la campera de cuero, cerrada, con su nombre escrito con la letra chica de él. «Es para después. Si me pasa algo.»
 
-Era una sola hoja. Una sola frase.
+Era una sola hoja, con unas pocas líneas.
 
-Shelina: lo que no te dije en la tranquera es que estoy orgulloso de vos. No por lo que vas a hacer. Por lo que sos. Tu mamá tenía razón: lo fuerte viene solo, si sos feliz. Sé feliz, hija. — Papá.
+«Shelina: lo que no te dije en la tranquera es que estoy orgulloso de vos. No por lo que vas a hacer. Por lo que sos. Tu mamá tenía razón: lo fuerte viene solo, si sos feliz. Sé feliz, hija. Papá.»
 
 Shelina la leyó una vez. Dos. Diez.
 
