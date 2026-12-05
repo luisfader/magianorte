@@ -6,6 +6,7 @@ window.MN_NOMBRES = { es: "Español", ru: "Русский", it: "Italiano", en: 
 window.MN_TEXTOS = {
   es: {
     marca: "Magia del Norte",
+    tema_titulo: "Tema", tema_light: "Día", tema_dark: "Noche", tema_romantic: "Romántico", tema_strict: "Estricto", tema_erotic: "Erótico",
     cat_nuevo: "Novedad",
     marcaSub: "Editorial",
     nav_inicio: "Inicio", nav_catalogo: "Catálogo", nav_autor: "El autor", nav_editorial: "La editorial",
@@ -31,6 +32,7 @@ window.MN_TEXTOS = {
   },
   ru: {
     marca: "Магия Севера",
+    tema_titulo: "Тема", tema_light: "День", tema_dark: "Ночь", tema_romantic: "Романтическая", tema_strict: "Строгая", tema_erotic: "Эротическая",
     cat_nuevo: "Новинка",
     marcaSub: "Издательство",
     nav_inicio: "Главная", nav_catalogo: "Каталог", nav_autor: "Автор", nav_editorial: "Издательство",
@@ -56,6 +58,7 @@ window.MN_TEXTOS = {
   },
   it: {
     marca: "Magia del Nord",
+    tema_titulo: "Tema", tema_light: "Giorno", tema_dark: "Notte", tema_romantic: "Romantico", tema_strict: "Rigoroso", tema_erotic: "Erotico",
     cat_nuevo: "Novità",
     marcaSub: "Casa editrice",
     nav_inicio: "Home", nav_catalogo: "Catalogo", nav_autor: "L'autore", nav_editorial: "La casa editrice",
@@ -81,6 +84,7 @@ window.MN_TEXTOS = {
   },
   en: {
     marca: "Magic of the North",
+    tema_titulo: "Theme", tema_light: "Day", tema_dark: "Night", tema_romantic: "Romantic", tema_strict: "Strict", tema_erotic: "Erotic",
     cat_nuevo: "New release",
     marcaSub: "Publishing house",
     nav_inicio: "Home", nav_catalogo: "Catalog", nav_autor: "The author", nav_editorial: "The press",
@@ -106,6 +110,7 @@ window.MN_TEXTOS = {
   },
   sr: {
     marca: "Magija Severa",
+    tema_titulo: "Tema", tema_light: "Dan", tema_dark: "Noć", tema_romantic: "Romantična", tema_strict: "Stroga", tema_erotic: "Erotska",
     cat_nuevo: "Novo izdanje",
     marcaSub: "Izdavačka kuća",
     nav_inicio: "Početna", nav_catalogo: "Katalog", nav_autor: "Autor", nav_editorial: "Izdavačka kuća",
