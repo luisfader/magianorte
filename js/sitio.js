@@ -85,7 +85,7 @@
       const c = h.portada || {};
       return `<li class="ficha">
         <a class="tapa" href="${base}" style="--c1:${esc(c.c1 || "")};--c2:${esc(c.c2 || "")}" aria-label="${esc(titulo)}">
-          <span class="t-autor">${esc(t.autor_nombre)}</span>${estrellaTapa}<span class="t-titulo">${esc(titulo)}</span>
+          ${c.imagen ? `<img src="${esc(c.imagen)}" alt="" width="1024" height="1536" style="position:absolute;inset:0;width:100%;height:100%;border-radius:inherit">` : `<span class="t-autor">${esc(t.autor_nombre)}</span>${estrellaTapa}<span class="t-titulo">${esc(titulo)}</span>`}
         </a>
         <div class="datos">
           <h3><a href="${base}">${esc(titulo)}</a></h3>

@@ -187,6 +187,7 @@ body { background: radial-gradient(90% 40% at 50% 0%, #0f1e44, var(--noche) 70%)
     const extra = capitulos.length > 1 ? `<span>${capitulos.length} ${esc(t.lec_caps)}</span>` : "";
     return `
       <header class="encabezado${chico ? " chico" : ""}">
+        ${!chico && meta.portada?.imagen ? `<img src="${esc(meta.portada.imagen)}" alt="${esc(titulo)}" width="1024" height="1536" style="width:min(260px,75%);height:auto">` : ""}
         <p class="col">${esc((meta.generos || []).map((g) => t["g_" + g] || g).join(" · "))}</p>
         ${chico ? `<a class="titulo-libro" href="${url(0)}" data-cap="0">${esc(titulo)}</a>` : `<h1>${esc(titulo)}</h1>`}
         ${chico ? "" : `<div class="meta"><span>${esc(t.autor_nombre)}</span>${meta.anio ? "<span>" + esc(meta.anio) + "</span>" : ""}${extra}<span>${min} ${esc(t.lec_min)}</span></div>
