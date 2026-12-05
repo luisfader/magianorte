@@ -24,5 +24,28 @@
     "antes": [
       "la-estrella-y-el-abismo"
     ]
+  },
+  {
+    "id": "mujer-de-rojo",
+    "tipo": "novela",
+    "generos": [
+      "novela",
+      "fantasia"
+    ],
+    "idiomas": [
+      "ru"
+    ],
+    "titulo": {
+      "ru": "Женщина в красном",
+      "es": "La mujer de rojo"
+    },
+    "anotacion": {
+      "ru": "Луис, тридцатипятилетний аргентинец из Мендосы, преподаёт испанский в Северном Городе и живёт тихой, предсказуемой жизнью — пока однажды зимним утром в его аудиторию не входит Натали, сорокалетняя женщина в красном с одной серебряной прядью у виска. Чай из самовара, старый словарь, письма синими чернилами — и любовь, от которой Натали расцветает и начинает светиться. Но чужая зависть превращается в тёмное заклятие, и Луису придётся спасать любимую единственным оружием, которое у него есть: словами. Светлая и романтичная сказка о любви, которой хватает на всех.",
+      "es": "Luis, un argentino de Mendoza de treinta y cinco años, enseña español en Ciudad del Norte y lleva una vida tranquila y previsible, hasta que una mañana de invierno entra en su clase Natali, una mujer de cuarenta años vestida de rojo, con un único mechón plateado en la sien. Té de samovar, un viejo diccionario, cartas con tinta azul y un amor que hace florecer a Natali hasta volverla luz. Pero la envidia ajena se convierte en un hechizo oscuro, y Luis tendrá que salvarla con la única arma que tiene: las palabras. Un cuento luminoso y romántico sobre un amor que alcanza para todos."
+    },
+    "portada": {
+      "c1": "#a3172f",
+      "c2": "#2a0710"
+    }
   }
 ]
