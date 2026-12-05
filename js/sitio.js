@@ -3,12 +3,6 @@
   let lang = MN_idioma();
   let historias = [];
 
-  // Cabecera sólida al bajar
-  const cab = document.getElementById("cab");
-  const alBajar = () => cab.classList.toggle("solida", scrollY > 40);
-  addEventListener("scroll", alBajar, { passive: true });
-  alBajar();
-
   // Botones de idioma (cabecera y sección editorial)
   document.querySelectorAll("[data-lang]").forEach((b) =>
     b.addEventListener("click", () => {
@@ -22,7 +16,6 @@
 
   // ---------- Catálogo de libros ----------
   const textos = {}; // id|idioma → { caps, min }
-  const abiertos = new Set();
   let filtro = "";
   const buscar = document.getElementById("buscar");
   if (buscar) buscar.addEventListener("input", () => { filtro = buscar.value.trim().toLowerCase(); pintarCatalogo(); });
@@ -60,15 +53,34 @@
 
   const estrellaTapa = '<svg viewBox="0 0 64 64" aria-hidden="true"><use href="#estrella"/></svg>';
 
+  // Portada de un libro: la imagen si existe; si no, una portada generada con sus colores.
+  function portada(h, titulo, t) {
+    const c = h.portada || {};
+    if (c.imagen) return `<div class="cover"><img src="${esc(c.imagen)}" alt="${esc(titulo)}" width="1024" height="1536" loading="lazy"></div>`;
+    return `<div class="cover gen" style="--c1:${esc(c.c1 || "")};--c2:${esc(c.c2 || "")}"><span class="ca">${esc(t.autor_nombre)}</span>${estrellaTapa}<span class="ct">${esc(titulo)}</span></div>`;
+  }
+
   function pintarCatalogo() {
     const t = MN_TEXTOS[lang];
     const ul = document.getElementById("libros");
     if (!ul) return;
     if (buscar) buscar.placeholder = t.cat_buscar;
-    const lista = historias
-      .filter((h) => !filtro || Object.values(h.titulo || {}).some((v) => String(v).toLowerCase().includes(filtro)))
+    const todos = historias.slice()
       .sort((a, b) => (b.anio || 0) - (a.anio || 0) || enIdioma(a.titulo).localeCompare(enIdioma(b.titulo)));
+    const lista = todos.filter((h) => !filtro || Object.values(h.titulo || {}).some((v) => String(v).toLowerCase().includes(filtro)));
     document.getElementById("cuenta").textContent = lista.length + " " + plural(lista.length, t);
+
+    // Novedad destacada (como la «recomendación del día» de LitFader)
+    const nov = document.getElementById("novedad");
+    const n0 = todos[0];
+    if (nov) nov.innerHTML = n0 && !filtro ? (() => {
+      const l = idiomaDe(n0), titulo = enIdioma(n0.titulo), anot = enIdioma(n0.anotacion);
+      return `<a class="rec" href="lector.html?id=${encodeURIComponent(n0.id)}&lang=${l}">
+        ${portada(n0, titulo, t)}
+        <div><span class="rec-k">✦ ${esc(t.cat_nuevo)} · ${esc(t.autor_nombre)}</span>
+          <h3>${esc(titulo)}</h3>${anot ? `<p>${esc(anot)}</p>` : ""}<span class="rec-go">${esc(t.leer)} →</span></div></a>`;
+    })() : "";
+
     if (!lista.length) {
       ul.innerHTML = `<li class="vacio-cat">${esc(historias.length ? t.cat_vacio : t.vacio)}</li>`;
       return;
@@ -76,39 +88,19 @@
     ul.innerHTML = lista.map((h) => {
       const l = idiomaDe(h);
       const titulo = enIdioma(h.titulo);
-      const base = "lector.html?id=" + encodeURIComponent(h.id) + "&lang=" + l;
       const med = textos[h.id + "|" + l];
-      const generos = (h.generos || []).map((g) => `<span class="etiqueta">${esc(t["g_" + g] || g)}</span>`).join("");
-      const idiomas = (h.idiomas || []).map((x) => MN_NOMBRES[x] || x).join(", ");
-      const anot = enIdioma(h.anotacion);
-      const abierto = abiertos.has(h.id);
-      const c = h.portada || {};
-      return `<li class="ficha">
-        <a class="tapa" href="${base}" style="--c1:${esc(c.c1 || "")};--c2:${esc(c.c2 || "")}" aria-label="${esc(titulo)}">
-          ${c.imagen ? `<img src="${esc(c.imagen)}" alt="" width="1024" height="1536" style="position:absolute;inset:0;width:100%;height:100%;border-radius:inherit">` : `<span class="t-autor">${esc(t.autor_nombre)}</span>${estrellaTapa}<span class="t-titulo">${esc(titulo)}</span>`}
-        </a>
-        <div class="datos">
-          <h3><a href="${base}">${esc(titulo)}</a></h3>
-          <p class="por">${esc(t.autor_nombre)}</p>
-          <dl>
-            ${generos ? `<dt>${esc(t.cat_genero)}</dt><dd>${generos}</dd>` : ""}
-            ${h.anio ? `<dt>${esc(t.cat_anio)}</dt><dd>${esc(h.anio)}</dd>` : ""}
-            <dt>${esc(t.cat_idioma)}</dt><dd>${esc(idiomas)}</dd>
-            ${med && med.caps > 1 ? `<dt>${esc(t.cat_caps)}</dt><dd>${med.caps} · ${med.min} ${esc(t.lec_min)}</dd>` : med ? `<dt></dt><dd>${med.min} ${esc(t.lec_min)}</dd>` : ""}
-          </dl>
-          ${anot ? `<p class="anotacion${abierto ? "" : " corta"}">${esc(anot)}</p>
-          <button class="mas" data-id="${esc(h.id)}">${esc(abierto ? t.cat_menos : t.cat_mas)}</button>` : ""}
-          <div class="acciones-libro">
-            <a class="btn btn-luz" href="${base}&cap=1">${esc(t.leer)}</a>
-            <a class="btn btn-borde" href="${base}">${esc(t.lec_indice)}</a>
-          </div>
-        </div>
-      </li>`;
+      const meta = (h.generos || []).map((g) => t["g_" + g] || g);
+      if (h.anio) meta.push(h.anio);
+      if (med && med.caps > 1) meta.push(med.caps + " " + t.lec_caps);
+      else if (med) meta.push(med.min + " " + t.lec_min);
+      const chips = (h.idiomas || []).map((x) => `<span class="chip">${esc(x)}</span>`).join("");
+      return `<li><a class="card" href="lector.html?id=${encodeURIComponent(h.id)}&lang=${l}">
+        ${portada(h, titulo, t)}
+        <h3>${esc(titulo)}</h3>
+        <span class="meta">${esc(meta.join(" · "))}</span>
+        <span class="chips">${chips}</span>
+      </a></li>`;
     }).join("");
-    ul.querySelectorAll(".mas").forEach((b) => b.addEventListener("click", () => {
-      abiertos.has(b.dataset.id) ? abiertos.delete(b.dataset.id) : abiertos.add(b.dataset.id);
-      pintarCatalogo();
-    }));
     lista.forEach(cargarTexto);
   }
 

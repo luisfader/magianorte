@@ -6,6 +6,7 @@ window.MN_NOMBRES = { es: "Español", ru: "Русский", it: "Italiano", en: 
 window.MN_TEXTOS = {
   es: {
     marca: "Magia del Norte",
+    cat_nuevo: "Novedad",
     marcaSub: "Editorial",
     nav_inicio: "Inicio", nav_catalogo: "Catálogo", nav_autor: "El autor", nav_editorial: "La editorial",
     hero_kicker: "Editorial de relatos, desde el norte",
@@ -30,6 +31,7 @@ window.MN_TEXTOS = {
   },
   ru: {
     marca: "Магия Севера",
+    cat_nuevo: "Новинка",
     marcaSub: "Издательство",
     nav_inicio: "Главная", nav_catalogo: "Каталог", nav_autor: "Автор", nav_editorial: "Издательство",
     hero_kicker: "Издательство рассказов с севера",
@@ -54,6 +56,7 @@ window.MN_TEXTOS = {
   },
   it: {
     marca: "Magia del Nord",
+    cat_nuevo: "Novità",
     marcaSub: "Casa editrice",
     nav_inicio: "Home", nav_catalogo: "Catalogo", nav_autor: "L'autore", nav_editorial: "La casa editrice",
     hero_kicker: "Casa editrice di racconti, dal nord",
@@ -78,6 +81,7 @@ window.MN_TEXTOS = {
   },
   en: {
     marca: "Magic of the North",
+    cat_nuevo: "New release",
     marcaSub: "Publishing house",
     nav_inicio: "Home", nav_catalogo: "Catalog", nav_autor: "The author", nav_editorial: "The press",
     hero_kicker: "A house of stories, from the north",
@@ -102,6 +106,7 @@ window.MN_TEXTOS = {
   },
   sr: {
     marca: "Magija Severa",
+    cat_nuevo: "Novo izdanje",
     marcaSub: "Izdavačka kuća",
     nav_inicio: "Početna", nav_catalogo: "Katalog", nav_autor: "Autor", nav_editorial: "Izdavačka kuća",
     hero_kicker: "Izdavačka kuća priča, sa severa",

@@ -1,89 +1,91 @@
-/* VOICE: callado, nocturno, de cuento contado junto al fuego.
-   IDEA: la editorial del norte; logotipo de estrella fugaz.
-   PICTURE: por ahora sin fondo ilustrado: portada lisa con el nombre.
-   COLOUR and TYPE: noche azul profunda, nieve, verde-hielo y dorado cálido; Cormorant Garamond + Manrope, Lora para leer.
-   LAYOUT: portada a pantalla completa, colecciones como tres libros, autor, editorial y pie nevado. */
+/* Magia del Norte — la misma gramática visual que LitFader (papel, letra de libro, cabecera fina,
+   portadas 2:3 en cuadrícula, ✦ ✦ ✦), pero en clave fría y nórdica: papel azulado, tinta de pizarra
+   y azul de fiordo como acento, en lugar del papel crema y el granate de LitFader.
+   Tipos: Cormorant Garamond (títulos), PT Serif (texto), Inter (interfaz). Claro y oscuro. */
 
 :root {
+  --bg: #eef2f6; --paper: #f8fafc; --ink: #1d2531; --muted: #5d6a7c; --line: #d5dde7;
+  --accent: #1f4f7a; --accent-soft: #dce7f2; --on-accent: #ffffff;
+  --shadow: 0 1px 2px rgba(20, 40, 70, .06), 0 8px 24px rgba(20, 40, 70, .08);
+  --display: "Cormorant Garamond", "PT Serif", Georgia, serif;
+  --text: "PT Serif", Georgia, serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f141c; --paper: #161d28; --ink: #e3e9f1; --muted: #95a3b6; --line: #273243;
+  --accent: #8fc3ec; --accent-soft: #1a2a3c; --on-accent: #0f141c;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .4);
   color-scheme: dark;
-  --noche: #060b18;
-  --noche2: #0b1530;
-  --nieve: #eaf1f8;
-  --niebla: #a3b4cc;
-  --aurora: #6ff2c1;
-  --hielo: #8fd8ff;
-  --ventana: #ffc96b;
-  --linea: rgba(234, 241, 248, .14);
-  --vidrio: rgba(14, 26, 54, .55);
-  --serif: "Cormorant Garamond", "Cormorant", Georgia, serif;
-  --sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --lectura: "Lora", Georgia, serif;
 }
-* { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-body {
-  margin: 0; background: var(--noche); color: var(--nieve);
-  font: 16px/1.6 var(--sans); overflow-x: clip;
-  -webkit-font-smoothing: antialiased;
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f141c; --paper: #161d28; --ink: #e3e9f1; --muted: #95a3b6; --line: #273243;
+    --accent: #8fc3ec; --accent-soft: #1a2a3c; --on-accent: #0f141c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .4);
+    color-scheme: dark;
+  }
 }
-a { color: inherit; }
-img, svg { display: block; max-width: 100%; }
-:focus-visible { outline: 2px solid var(--aurora); outline-offset: 3px; border-radius: 6px; }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+/* Nombres antiguos, para las páginas que aún los usan */
+:root { --noche: var(--bg); --nieve: var(--ink); --niebla: var(--muted); --aurora: var(--accent); --hielo: var(--accent);
+  --ventana: var(--accent); --linea: var(--line); --vidrio: var(--paper); --serif: var(--display); --lectura: var(--text); }
 
-/* ---------- Cabecera ---------- */
-.cab {
-  position: fixed; inset: 0 0 auto; z-index: 20;
-  display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
-  padding: 14px max(5vw, 16px);
-  background: linear-gradient(to bottom, rgba(6, 11, 24, .92), rgba(6, 11, 24, 0));
-  transition: background .3s;
-}
-.cab.solida { background: rgba(6, 11, 24, .9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linea); }
-.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto; }
-.logo svg { width: 38px; height: 38px; flex: none; }
-.logo b { font: 600 22px/1 var(--serif); letter-spacing: .01em; display: block; }
-.logo small { font-size: 12px; color: var(--niebla); display: block; margin-top: 3px; }
-.menu { display: flex; gap: 4px; flex-wrap: wrap; }
-.menu a { text-decoration: none; font-size: 14px; color: var(--niebla); padding: 10px 12px; border-radius: 999px; }
-.menu a:hover { color: var(--nieve); background: rgba(255, 255, 255, .06); }
-.idiomas { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--linea); border-radius: 999px; background: rgba(6, 11, 24, .5); }
-.idiomas button {
-  font: 600 12px/1 var(--sans); color: var(--niebla); background: none; border: 0;
-  min-width: 38px; min-height: 34px; border-radius: 999px; cursor: pointer; text-transform: uppercase;
-}
-.idiomas button[aria-pressed="true"] { background: var(--nieve); color: var(--noche); }
-@media (max-width: 760px) { .menu { display: none; } }
-@media (max-width: 480px) {
-  .cab { gap: 10px; padding: 10px 12px; }
-  .logo small { display: none; }
-  .logo b { font-size: 19px; }
-  .logo svg { width: 32px; height: 32px; }
-  .idiomas button { min-width: 32px; font-size: 11px; }
-}
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--text); line-height: 1.6; min-height: 100vh;
+  display: flex; flex-direction: column; overflow-x: clip; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+img, svg { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+main { flex: 1; }
+
+/* ---------- Cabecera (como LitFader) ---------- */
+header.top { border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: 0; z-index: 10; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 6px 14px; min-height: 60px; flex-wrap: wrap; padding-block: 6px; }
+.brand { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-size: 24px; font-weight: 600; text-decoration: none; letter-spacing: .01em; white-space: nowrap; }
+.brand svg { width: 26px; height: 26px; color: var(--accent); flex: none; }
+.brand small { font-family: var(--sans); font-size: 12px; color: var(--muted); font-weight: 500; margin-left: 4px; letter-spacing: .04em; text-transform: uppercase; }
+.nav { display: flex; gap: 2px; font-family: var(--sans); font-size: 14px; }
+.nav a { text-decoration: none; color: var(--muted); padding: 6px 9px; border-radius: 6px; }
+.nav a:hover { color: var(--accent); }
+.der { display: flex; align-items: center; gap: 4px; }
+.langs { display: flex; gap: 2px; font-family: var(--sans); font-size: 13px; }
+.langs button, .tema { border: 0; background: none; padding: 6px 7px; min-height: 32px; border-radius: 6px; cursor: pointer; color: var(--muted);
+  font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.langs button[aria-pressed="true"] { color: var(--accent); background: var(--accent-soft); }
+.langs button:hover, .tema:hover { color: var(--ink); }
+.tema { width: 34px; font-size: 16px; letter-spacing: 0; }
+@media (max-width: 820px) { .nav { display: none; } }
+@media (max-width: 560px) { .pill { padding: 0 16px; font-size: 13px; } .brand small { display: none; } .brand { font-size: 21px; } }
+
+/* ---------- Portada ---------- */
+.hero { padding: 72px 0 40px; text-align: center; }
+.eyebrow { font-family: var(--sans); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0; }
+.hero h1 { font-family: var(--display); font-weight: 500; font-size: clamp(44px, 8vw, 80px); line-height: 1.02; margin: 14px 0 16px; text-wrap: balance; }
+.hero p.lead { max-width: 580px; margin: 0 auto; color: var(--muted); font-size: 18px; }
+.ornament { color: var(--accent); font-size: 20px; margin: 28px 0 0; letter-spacing: .5em; }
+.pill { display: inline-flex; align-items: center; min-height: 44px; margin: 22px 3px 0; border: 1px solid var(--line); border-radius: 30px; padding: 0 22px;
+  text-decoration: none; font-family: var(--sans); font-size: 14px; color: var(--accent); background: var(--paper); transition: transform .2s, box-shadow .2s; }
+button.pill { cursor: pointer; }
+.pill:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+
+/* ---------- Secciones ---------- */
+.sec { padding: 30px 0 64px; }
+.sec + .sec { border-top: 1px solid var(--line); padding-top: 56px; }
+.sec-head { text-align: center; margin-bottom: 30px; }
+.sec-head h2 { font-family: var(--display); font-weight: 500; font-size: clamp(32px, 5vw, 44px); line-height: 1.05; margin: 8px 0 6px; }
+.sec-head p { margin: 0; color: var(--muted); }
 
 /* ---------- Botones ---------- */
-.btn {
-  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px;
-  border-radius: 999px; font: 600 15px/1 var(--sans); text-decoration: none; transition: transform .2s, background .2s;
-}
-.btn:hover { transform: translateY(-2px); }
-.btn-luz { background: var(--nieve); color: var(--noche); box-shadow: 0 0 40px rgba(111, 242, 193, .25); }
-.btn-borde { border: 1px solid rgba(234, 241, 248, .35); color: var(--nieve); }
-.btn-borde:hover { background: rgba(255, 255, 255, .06); }
-
-/* ---------- Bandas y títulos comunes ---------- */
-.banda { padding: clamp(64px, 9vw, 120px) max(5vw, 16px); position: relative; }
-.dentro { max-width: 1180px; margin: 0 auto; }
-.runa { font: 400 28px/1 var(--serif); color: var(--aurora); opacity: .8; display: block; margin-bottom: 14px; }
-h2.tit { font: 600 clamp(36px, 5vw, 52px)/1.05 var(--serif); margin: 0 0 12px; text-wrap: balance; }
-.sub { color: var(--niebla); font-size: 17px; margin: 0; max-width: 60ch; }
+.btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; font: 600 14px/1 var(--sans);
+  text-decoration: none; border: 1px solid var(--accent); transition: transform .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-luz { background: var(--accent); color: var(--on-accent); }
+.btn-borde { background: transparent; color: var(--accent); }
 
 /* ---------- Pie ---------- */
-.pie {
-  padding: 56px max(5vw, 16px) 40px; border-top: 1px solid var(--linea);
-  background: linear-gradient(to bottom, var(--noche), #040810);
-  color: var(--niebla); font-size: 14px;
-}
-.pie .dentro { display: flex; flex-wrap: wrap; gap: 18px 40px; align-items: center; justify-content: space-between; }
-.pie .logo b { color: var(--nieve); }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-family: var(--sans); font-size: 13px; padding: 24px 0; text-align: center; }
+footer p { margin: 2px 0; }
