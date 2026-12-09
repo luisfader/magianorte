@@ -47,5 +47,30 @@
       "c1": "#a3172f",
       "c2": "#2a0710"
     }
+  },
+  {
+    "id": "reino-de-lara",
+    "tipo": "novela",
+    "generos": [
+      "fantasia",
+      "aventura",
+      "novela"
+    ],
+    "idiomas": [
+      "es",
+      "ru"
+    ],
+    "titulo": {
+      "es": "El reino de Lara",
+      "ru": "Королевство Лары"
+    },
+    "anotacion": {
+      "es": "Lara, la princesa de Valdoria, rubia y de ojos verdes, tuvo una vida demasiado buena hasta la noche de sus dieciocho años, cuando unos jinetes del desierto asaltan el castillo y se llevan al rey y a la reina. Ella logra escapar, cae por un barranco y sobrevive escondida en una caverna donde encuentra las pistas que la llevan a Pastizal, un pueblito de pastores. Allí se reencuentra con Acerea, una pastora que perdió a su mejor amiga a manos de los mismos secuestradores: los Errantes, nómades que venden esclavos. Juntas emprenden la búsqueda guiadas por una vieja espada que guarda un secreto grabado en el acero. Una novela de fantasía y aventura sobre la amistad, el coraje y no resignarse.",
+      "ru": "Лара, светловолосая и зеленоглазая принцесса Вальдории, жила слишком хорошей жизнью до ночи своего восемнадцатилетия, когда всадники пустыни нападают на замок и уводят короля и королеву. Ей удаётся бежать, она срывается с обрыва, выживает, прячась в пещере, и находит там подсказки, ведущие в Пастбище, маленькую пастушью деревню. Там она встречает Асерею, пастушку, которая потеряла лучшую подругу из-за тех же похитителей, Скитальцев, кочевников-работорговцев. Вместе они отправляются на поиски, и путь им указывает старый меч, хранящий тайну, вырезанную на стали. Фэнтези и приключения о дружбе, смелости и о том, как не смиряться."
+    },
+    "portada": {
+      "c1": "#2f6b3a",
+      "c2": "#0d2414"
+    }
   }
 ]

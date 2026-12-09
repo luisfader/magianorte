@@ -189,7 +189,7 @@
   function encabezado(t, chico) {
     const min = Math.max(1, Math.round(texto.split(/\s+/).length / 200));
     const titulo = enIdioma(meta.titulo);
-    const extra = capitulos.length > 1 ? `<span>${capitulos.length} ${esc(t.lec_caps)}</span>` : "";
+    const extra = capitulos.length > 1 ? `<span>${capitulos.length} ${esc((capitulos.length % 10 >= 2 && capitulos.length % 10 <= 4 && (capitulos.length % 100 < 12 || capitulos.length % 100 > 14) && t.lec_caps_few) || t.lec_caps)}</span>` : "";
     return `
       <header class="encabezado${chico ? " chico" : ""}">
         ${!chico && meta.portada?.imagen ? `<img src="${esc(meta.portada.imagen)}" alt="${esc(titulo)}" width="1024" height="1536" style="width:min(240px,70%);height:auto;margin:0 auto 22px;border-radius:4px 10px 10px 4px;box-shadow:var(--shadow)">` : ""}

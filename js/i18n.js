@@ -54,7 +54,7 @@ window.MN_TEXTOS = {
     lec_volver: "Назад к каталогу", lec_cargando: "Загрузка…", lec_noexiste: "Этой истории пока нет.",
     lec_noidioma: "Эта история пока недоступна на этом языке.", lec_min: "мин чтения",
     lec_letra: "Размер шрифта", lec_fin: "Конец",
-    lec_indice: "Оглавление", lec_empezar: "Начать чтение", lec_seguir: "Продолжить чтение", lec_ant: "Назад", lec_sig: "Далее", lec_de: "из", lec_caps: "глав"
+    lec_indice: "Оглавление", lec_empezar: "Начать чтение", lec_seguir: "Продолжить чтение", lec_ant: "Назад", lec_sig: "Далее", lec_de: "из", lec_caps: "глав", lec_caps_few: "главы"
   },
   it: {
     marca: "Magia del Nord",

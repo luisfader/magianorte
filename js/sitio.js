@@ -92,7 +92,7 @@
       const med = textos[h.id + "|" + l];
       const meta = (h.generos || []).map((g) => t["g_" + g] || g);
       if (h.anio) meta.push(h.anio);
-      if (med && med.caps > 1) meta.push(med.caps + " " + t.lec_caps);
+      if (med && med.caps > 1) meta.push(med.caps + " " + ((med.caps % 10 >= 2 && med.caps % 10 <= 4 && (med.caps % 100 < 12 || med.caps % 100 > 14) && t.lec_caps_few) || t.lec_caps));
       else if (med) meta.push(med.min + " " + t.lec_min);
       const chips = (h.idiomas || []).map((x) => `<span class="chip">${esc(x)}</span>`).join("");
       return `<li><a class="card" href="lector.html?id=${encodeURIComponent(h.id)}&lang=${l}">
