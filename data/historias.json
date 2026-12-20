@@ -72,5 +72,27 @@
       "c1": "#2f6b3a",
       "c2": "#0d2414"
     }
+  },
+  {
+    "id": "blade-of-the-north",
+    "tipo": "novela",
+    "generos": [
+      "aventura",
+      "novela"
+    ],
+    "idiomas": [
+      "en"
+    ],
+    "titulo": {
+      "en": "The Blade of the North",
+      "es": "La espada del Norte"
+    },
+    "anotacion": {
+      "en": "Mario Cellini and Marcel have been inseparable since childhood: one born in the working quarters of the City of the North, the other the son of a diplomat, brought together by the blade. When Fiora enters their lives, a friendship forged in steel begins to crack, and a betrayal turns Mario into a fugitive. Running from the law and toward the truth, he will have to find the evidence that clears his name and, years later, face the past in one last duel. A novel for learning English, with vocabulary at the end of every chapter: a tale of friendship, betrayal and the pursuit of honor."
+    },
+    "portada": {
+      "c1": "#7a5a1e",
+      "c2": "#140d04"
+    }
   }
 ]
