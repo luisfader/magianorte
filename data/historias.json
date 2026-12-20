@@ -45,7 +45,8 @@
     },
     "portada": {
       "c1": "#a3172f",
-      "c2": "#2a0710"
+      "c2": "#2a0710",
+      "imagen": "historias/mujer-de-rojo/portada.jpg"
     }
   },
   {
@@ -70,7 +71,8 @@
     },
     "portada": {
       "c1": "#2f6b3a",
-      "c2": "#0d2414"
+      "c2": "#0d2414",
+      "imagen": "historias/reino-de-lara/portada.jpg"
     }
   },
   {
@@ -92,7 +94,8 @@
     },
     "portada": {
       "c1": "#7a5a1e",
-      "c2": "#140d04"
+      "c2": "#140d04",
+      "imagen": "historias/blade-of-the-north/portada.jpg"
     }
   }
 ]
